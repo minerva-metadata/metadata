@@ -1,0 +1,142 @@
+{
+  "aliases": {
+    "adventure (europe)": {
+      "game_id": "adventure",
+      "metadata": {
+        "publisher": "Atari"
+      }
+    },
+    "adventure (usa)": {
+      "game_id": "adventure",
+      "metadata": {
+        "publisher": "Atari"
+      }
+    },
+    "asteroids (europe)": {
+      "game_id": "asteroids",
+      "metadata": {
+        "publisher": "Atari"
+      }
+    },
+    "asteroids (japan, usa) (en)": {
+      "game_id": "asteroids",
+      "metadata": {
+        "publisher": "Atari"
+      }
+    },
+    "centipede (europe)": {
+      "game_id": "centipede",
+      "metadata": {
+        "publisher": "Atari"
+      }
+    },
+    "centipede (japan, usa) (en)": {
+      "game_id": "centipede",
+      "metadata": {
+        "publisher": "Atari"
+      }
+    },
+    "combat ~ tank-plus (usa)": {
+      "game_id": "combat",
+      "metadata": {
+        "publisher": "Atari"
+      }
+    },
+    "missile command (europe)": {
+      "game_id": "missile-command",
+      "metadata": {
+        "publisher": "Atari"
+      }
+    },
+    "missile command (usa)": {
+      "game_id": "missile-command",
+      "metadata": {
+        "publisher": "Atari"
+      }
+    },
+    "pitfall! - pitfall harry's jungle adventure (usa)": {
+      "game_id": "pitfall",
+      "metadata": {
+        "publisher": "Activision"
+      }
+    },
+    "yars' revenge (europe)": {
+      "game_id": "yars-revenge",
+      "metadata": {
+        "publisher": "Atari"
+      }
+    },
+    "yars' revenge (usa)": {
+      "game_id": "yars-revenge",
+      "metadata": {
+        "publisher": "Atari"
+      }
+    }
+  },
+  "games": {
+    "adventure": {
+      "artwork": {},
+      "metadata": {
+        "genres": [
+          "Action Adventure"
+        ]
+      },
+      "title": "Adventure"
+    },
+    "asteroids": {
+      "artwork": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
+      "title": "Asteroids"
+    },
+    "centipede": {
+      "artwork": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
+      "title": "Centipede"
+    },
+    "combat": {
+      "artwork": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
+      "title": "Combat"
+    },
+    "missile-command": {
+      "artwork": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
+      "title": "Missile Command"
+    },
+    "pitfall": {
+      "artwork": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
+      "title": "Pitfall!"
+    },
+    "yars-revenge": {
+      "artwork": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
+      "title": "Yars' Revenge"
+    }
+  },
+  "system": "atari2600"
+}
