@@ -1,39 +1,1012 @@
 {
   "aliases": {
+    "3-d genesis (usa) (proto)": {
+      "game_id": "3-d-genesis",
+      "metadata": {
+        "publisher": "Amiga",
+        "year": 1983
+      }
+    },
+    "3-d ghost attack (usa) (proto)": {
+      "game_id": "3-d-ghost-attack",
+      "metadata": {
+        "publisher": "Amiga",
+        "year": 1983
+      }
+    },
+    "3-d tic-tac-toe (europe)": {
+      "game_id": "3-d-tic-tac-toe",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "3-d tic-tac-toe (usa)": {
+      "game_id": "3-d-tic-tac-toe",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "3-d zapper (usa) (proto) (earlier)": {
+      "game_id": "3-d-zapper",
+      "metadata": {
+        "publisher": "U.S. Games Corporation / Vidtec",
+        "year": 1983
+      }
+    },
+    "32 in 1 game cartridge (europe, australia)": {
+      "game_id": "32-in-1",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1988
+      }
+    },
+    "4 game in one (europe) (bit corporation)": {
+      "game_id": "open-sesame",
+      "metadata": {
+        "year": 1983
+      }
+    },
+    "acid drop (europe)": {
+      "game_id": "acid-drop",
+      "metadata": {
+        "publisher": "Salu",
+        "year": 1992
+      }
+    },
+    "action man - action force (europe)": {
+      "game_id": "g-i-joe-cobra-strike",
+      "metadata": {
+        "publisher": "Parker Bros",
+        "year": 1983
+      }
+    },
+    "activision decathlon, the (europe)": {
+      "game_id": "the-activision-decathlon",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "activision decathlon, the (usa)": {
+      "game_id": "the-activision-decathlon",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
     "adventure (europe)": {
       "game_id": "adventure",
       "metadata": {
-        "publisher": "Atari"
+        "publisher": "Atari",
+        "year": 1978
       }
     },
     "adventure (usa)": {
       "game_id": "adventure",
       "metadata": {
-        "publisher": "Atari"
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "adventures of tron (usa)": {
+      "game_id": "adventures-of-tron",
+      "metadata": {
+        "publisher": "Mattel Electronics",
+        "year": 1983
+      }
+    },
+    "adventures on gx-12 (europe)": {
+      "game_id": "adventures-of-tron",
+      "metadata": {
+        "publisher": "Telegames",
+        "year": 1989
+      }
+    },
+    "air raid (usa)": {
+      "game_id": "air-raid",
+      "metadata": {
+        "publisher": "Men-A-Vision",
+        "year": 1982
+      }
+    },
+    "air raiders (usa)": {
+      "game_id": "air-raiders",
+      "metadata": {
+        "publisher": "Mattel Electronics",
+        "year": 1982
+      }
+    },
+    "air-sea battle (europe)": {
+      "game_id": "air-sea-battle",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1977
+      }
+    },
+    "air-sea battle ~ target fun (japan, usa) (en)": {
+      "game_id": "air-sea-battle",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1977
+      }
+    },
+    "airlock (usa)": {
+      "game_id": "airlock",
+      "metadata": {
+        "publisher": "Data Age",
+        "year": 1982
+      }
+    },
+    "airlock (usa) (proto)": {
+      "game_id": "airlock",
+      "metadata": {
+        "publisher": "Data Age",
+        "year": 1982
+      }
+    },
+    "alien (usa)": {
+      "game_id": "alien-20th-century-fox",
+      "metadata": {
+        "publisher": "20th Century Fox",
+        "year": 1982
+      }
+    },
+    "alien's return (europe)": {
+      "game_id": "go-go-home-monster",
+      "metadata": {
+        "publisher": "Home Vision",
+        "year": 1983
+      }
+    },
+    "alligator people (usa) (proto)": {
+      "game_id": "the-alligator-people",
+      "metadata": {
+        "publisher": "20th Century Fox",
+        "year": 1983
+      }
+    },
+    "alpha beam with ernie (japan, usa) (en)": {
+      "game_id": "alpha-beam-with-ernie",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "amidar (europe)": {
+      "game_id": "amidar",
+      "metadata": {
+        "publisher": "Parker Bros",
+        "year": 1983
+      }
+    },
+    "amidar (usa)": {
+      "game_id": "amidar",
+      "metadata": {
+        "publisher": "Parker Bros",
+        "year": 1983
+      }
+    },
+    "androman on the moon (usa) (proto)": {
+      "game_id": "androman-on-the-moon",
+      "metadata": {
+        "publisher": "Western Technologies",
+        "year": 1984
+      }
+    },
+    "angeln i (germany)": {
+      "game_id": "angeln-i",
+      "metadata": {
+        "publisher": "Ariola"
+      }
+    },
+    "angriff der luftflotten (germany)": {
+      "game_id": "m-a-d",
+      "metadata": {
+        "publisher": "Starsoft",
+        "year": 1983
+      }
+    },
+    "armor ambush (europe)": {
+      "game_id": "armor-ambush",
+      "metadata": {
+        "publisher": "Telegames",
+        "year": 1989
+      }
+    },
+    "armor ambush (usa)": {
+      "game_id": "armor-ambush",
+      "metadata": {
+        "publisher": "Mattel Electronics",
+        "year": 1982
+      }
+    },
+    "artillery duel (europe)": {
+      "game_id": "artillery-duel",
+      "metadata": {
+        "publisher": "Xonox",
+        "year": 1983
+      }
+    },
+    "assault (usa)": {
+      "game_id": "assault",
+      "metadata": {
+        "publisher": "Bomb",
+        "year": 1983
       }
     },
     "asteroids (europe)": {
       "game_id": "asteroids",
       "metadata": {
-        "publisher": "Atari"
+        "publisher": "Atari",
+        "year": 1981
       }
     },
     "asteroids (japan, usa) (en)": {
       "game_id": "asteroids",
       "metadata": {
-        "publisher": "Atari"
+        "publisher": "Atari",
+        "year": 1981
+      }
+    },
+    "astroblast (europe)": {
+      "game_id": "astroblast",
+      "metadata": {
+        "publisher": "Mattel Electronics",
+        "year": 1982
+      }
+    },
+    "astroblast (usa)": {
+      "game_id": "astroblast",
+      "metadata": {
+        "publisher": "Mattel Electronics",
+        "year": 1982
+      }
+    },
+    "astroblast (usa) (v1.1)": {
+      "game_id": "astroblast",
+      "metadata": {
+        "publisher": "Mattel Electronics",
+        "year": 1982
+      }
+    },
+    "atari video cube (usa)": {
+      "game_id": "atari-video-cube",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "atlantis (europe)": {
+      "game_id": "atlantis-imagic",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "atlantis (usa)": {
+      "game_id": "atlantis-imagic",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "atlantis ii (usa)": {
+      "game_id": "atlantis-imagic",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "bachelor party (usa)": {
+      "game_id": "bachelor-party",
+      "metadata": {
+        "publisher": "American Multiple Industries",
+        "year": 1982
+      }
+    },
+    "bachelorette party (usa)": {
+      "game_id": "bachelor-party",
+      "metadata": {
+        "publisher": "PlayAround / JHM",
+        "year": 1982
+      }
+    },
+    "backgammon (europe)": {
+      "game_id": "backgammon",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "backgammon (usa)": {
+      "game_id": "backgammon",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "bank heist (europe)": {
+      "game_id": "bank-heist",
+      "metadata": {
+        "publisher": "Hi-Score",
+        "year": 1983
+      }
+    },
+    "bank heist (usa)": {
+      "game_id": "bank-heist",
+      "metadata": {
+        "publisher": "20th Century Fox",
+        "year": 1983
+      }
+    },
+    "barnstorming (europe)": {
+      "game_id": "barnstorming",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1982
+      }
+    },
+    "barnstorming (usa)": {
+      "game_id": "barnstorming",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1982
+      }
+    },
+    "base attack (europe)": {
+      "game_id": "base-attack",
+      "metadata": {
+        "publisher": "HomeVision",
+        "year": 1983
+      }
+    },
+    "basic math (europe)": {
+      "game_id": "fun-with-numbers",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "basic math (usa)": {
+      "game_id": "fun-with-numbers",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "basic programming (europe)": {
+      "game_id": "basic-programming",
+      "metadata": {
+        "publisher": "Telegames",
+        "year": 1978
+      }
+    },
+    "basic programming (usa)": {
+      "game_id": "basic-programming",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "basketball (europe)": {
+      "game_id": "basketball",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "basketball (usa)": {
+      "game_id": "basketball",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "battlezone (japan, usa) (en)": {
+      "game_id": "battlezone",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "beamrider (europe)": {
+      "game_id": "beamrider",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1984
+      }
+    },
+    "beamrider (usa)": {
+      "game_id": "beamrider",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1984
+      }
+    },
+    "beany bopper (usa)": {
+      "game_id": "beany-bopper-20th-century-fox",
+      "metadata": {
+        "publisher": "20th Century Fox",
+        "year": 1983
+      }
+    },
+    "beat'em & eat'em (europe)": {
+      "game_id": "beat-em-and-eat-em-mystique",
+      "metadata": {
+        "publisher": "American Multiple Industries",
+        "year": 1982
+      }
+    },
+    "beat'em & eat'em (usa)": {
+      "game_id": "beat-em-and-eat-em-mystique",
+      "metadata": {
+        "publisher": "American Multiple Industries",
+        "year": 1982
+      }
+    },
+    "berenstain bears (usa)": {
+      "game_id": "berenstain-bears",
+      "metadata": {
+        "publisher": "Coleco",
+        "year": 1984
+      }
+    },
+    "bermuda triangle (europe)": {
+      "game_id": "bermuda-triangle",
+      "metadata": {
+        "publisher": "Gameworld",
+        "year": 1983
+      }
+    },
+    "bermuda triangle (usa)": {
+      "game_id": "bermuda-triangle",
+      "metadata": {
+        "publisher": "Data Age",
+        "year": 1982
+      }
+    },
+    "berzerk (europe)": {
+      "game_id": "berzerk",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "berzerk (japan, usa) (en)": {
+      "game_id": "berzerk",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "big bird's egg catch (europe)": {
+      "game_id": "big-bird-s-egg-catch",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "big bird's egg catch (japan, usa) (en)": {
+      "game_id": "big-bird-s-egg-catch",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "bionic breakthrough (usa) (proto)": {
+      "game_id": "bionic-breakthrough-prototype-19840622",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "black jack (europe)": {
+      "game_id": "blackjack-black-jack",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1977
+      }
+    },
+    "black jack (usa)": {
+      "game_id": "blackjack-black-jack",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1977
+      }
+    },
+    "bloody human freeway (usa) (proto)": {
+      "game_id": "bloody-human-freeway",
+      "metadata": {
+        "publisher": "Activision"
+      }
+    },
+    "blueprint (europe)": {
+      "game_id": "blueprint",
+      "metadata": {
+        "publisher": "CBS Electronics",
+        "year": 1983
+      }
+    },
+    "blueprint (usa)": {
+      "game_id": "blueprint",
+      "metadata": {
+        "publisher": "CBS Electronics",
+        "year": 1983
+      }
+    },
+    "bmx air master (australia)": {
+      "game_id": "bmx-air-master-atari",
+      "metadata": {
+        "publisher": "TNT Games",
+        "year": 1989
+      }
+    },
+    "bmx air master (europe)": {
+      "game_id": "bmx-air-master-atari",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1990
+      }
+    },
+    "bmx air master (usa)": {
+      "game_id": "bmx-air-master-atari",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1990
+      }
+    },
+    "bobby is going home (europe)": {
+      "game_id": "bobby-is-going-home-bobby-geht-heim",
+      "metadata": {
+        "publisher": "Bit Corporation",
+        "year": 1983
+      }
+    },
+    "bobby is going home (usa)": {
+      "game_id": "bobby-is-going-home-bobby-geht-heim",
+      "metadata": {
+        "publisher": "Bit Corporation",
+        "year": 1983
+      }
+    },
+    "bogey blaster (europe)": {
+      "game_id": "air-raiders",
+      "metadata": {
+        "publisher": "Telegames",
+        "year": 1982
+      }
+    },
+    "boing! (europe)": {
+      "game_id": "boing",
+      "metadata": {
+        "publisher": "First Star Software",
+        "year": 1983
+      }
+    },
+    "boing! (usa)": {
+      "game_id": "boing",
+      "metadata": {
+        "publisher": "First Star Software",
+        "year": 1983
+      }
+    },
+    "boom bang (europe)": {
+      "game_id": "crackpots",
+      "metadata": {
+        "publisher": "Suntek"
+      }
+    },
+    "bouncin' baby bunnies (usa) (proto)": {
+      "game_id": "bouncin-baby-bunnies",
+      "metadata": {
+        "publisher": "Telesys",
+        "year": 1983
+      }
+    },
+    "bowling (europe)": {
+      "game_id": "bowling",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "bowling (usa)": {
+      "game_id": "bowling",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "boxen (germany) (en)": {
+      "game_id": "boxen",
+      "metadata": {
+        "publisher": "Ariola"
+      }
+    },
+    "boxing (europe)": {
+      "game_id": "boxing-box-champion",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1980
+      }
+    },
+    "boxing (usa)": {
+      "game_id": "boxing-la-boxe",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1980
+      }
+    },
+    "brain games (europe)": {
+      "game_id": "brain-games",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "brain games (usa)": {
+      "game_id": "brain-games",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "breakout (europe) (rev 1)": {
+      "game_id": "breakout-breakaway-iv",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "breakout ~ breakaway iv (japan, usa) (en)": {
+      "game_id": "breakout-breakaway-iv",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "bridge (usa)": {
+      "game_id": "bridge",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1980
+      }
+    },
+    "bridge (usa) (v1.1)": {
+      "game_id": "bridge",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1980
+      }
+    },
+    "buck rogers - planet of zoom (europe)": {
+      "game_id": "buck-rogers-planet-of-zoom",
+      "metadata": {
+        "publisher": "Sega",
+        "year": 1983
+      }
+    },
+    "buck rogers - planet of zoom (usa)": {
+      "game_id": "buck-rogers-planet-of-zoom",
+      "metadata": {
+        "publisher": "Sega",
+        "year": 1983
+      }
+    },
+    "bugs (europe)": {
+      "game_id": "bugs",
+      "metadata": {
+        "publisher": "Gameworld",
+        "year": 1983
+      }
+    },
+    "bugs (usa)": {
+      "game_id": "bugs",
+      "metadata": {
+        "publisher": "Data Age",
+        "year": 1982
+      }
+    },
+    "bugs bunny (usa) (proto 1)": {
+      "game_id": "bugs-bunny-prototype-19830804",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "bugs bunny (usa) (proto 2)": {
+      "game_id": "bugs-bunny-prototype-19830804",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "bump 'n' jump (europe)": {
+      "game_id": "bump-n-jump",
+      "metadata": {
+        "publisher": "Telegames",
+        "year": 1989
+      }
+    },
+    "bumper bash (usa)": {
+      "game_id": "bumper-bash",
+      "metadata": {
+        "publisher": "Spectravideo",
+        "year": 1983
+      }
+    },
+    "burgertime (usa)": {
+      "game_id": "burgertime",
+      "metadata": {
+        "publisher": "M Network",
+        "year": 1983
+      }
+    },
+    "burning desire (europe)": {
+      "game_id": "burning-desire",
+      "metadata": {
+        "publisher": "PlayAround",
+        "year": 1982
+      }
+    },
+    "burning desire (usa)": {
+      "game_id": "burning-desire",
+      "metadata": {
+        "publisher": "PlayAround",
+        "year": 1982
+      }
+    },
+    "cakewalk (europe)": {
+      "game_id": "cakewalk",
+      "metadata": {
+        "publisher": "CommaVid",
+        "year": 1983
+      }
+    },
+    "cakewalk (usa)": {
+      "game_id": "cakewalk",
+      "metadata": {
+        "publisher": "CommaVid",
+        "year": 1983
+      }
+    },
+    "california games (europe)": {
+      "game_id": "california-games",
+      "metadata": {
+        "publisher": "Epyx",
+        "year": 1988
+      }
+    },
+    "california games (usa)": {
+      "game_id": "california-games",
+      "metadata": {
+        "publisher": "Epyx",
+        "year": 1988
+      }
+    },
+    "canyon bomber (usa)": {
+      "game_id": "canyon-bomber",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "care bears (usa) (proto)": {
+      "game_id": "care-bears",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "carnival (europe)": {
+      "game_id": "carnival",
+      "metadata": {
+        "publisher": "CBS Electronics",
+        "year": 1982
+      }
+    },
+    "carnival (usa)": {
+      "game_id": "carnival",
+      "metadata": {
+        "publisher": "Coleco",
+        "year": 1982
+      }
+    },
+    "casino (europe)": {
+      "game_id": "casino-poker-plus",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "casino ~ poker plus (usa)": {
+      "game_id": "casino-poker-plus",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "cat trax (usa)": {
+      "game_id": "cat-trax",
+      "metadata": {
+        "publisher": "UA Limited",
+        "year": 1983
+      }
+    },
+    "cathouse blues (usa)": {
+      "game_id": "cathouse-blues",
+      "metadata": {
+        "publisher": "PlayAround",
+        "year": 1982
       }
     },
     "centipede (europe)": {
       "game_id": "centipede",
       "metadata": {
-        "publisher": "Atari"
+        "publisher": "Atari",
+        "year": 1983
       }
     },
     "centipede (japan, usa) (en)": {
       "game_id": "centipede",
       "metadata": {
-        "publisher": "Atari"
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "challenge (canada)": {
+      "game_id": "challenge-unknown",
+      "metadata": {
+        "publisher": "Zellers"
+      }
+    },
+    "challenge of.... nexar, the (europe)": {
+      "game_id": "the-challenge-of-nexar",
+      "metadata": {
+        "publisher": "Spectravideo",
+        "year": 1982
+      }
+    },
+    "challenge of.... nexar, the (usa)": {
+      "game_id": "the-challenge-of-nexar",
+      "metadata": {
+        "publisher": "Spectravideo",
+        "year": 1982
+      }
+    },
+    "championship soccer (europe)": {
+      "game_id": "championship-soccer-soccer",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "championship soccer ~ soccer (usa)": {
+      "game_id": "championship-soccer-soccer",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "chase the chuck wagon (usa)": {
+      "game_id": "chase-the-chuckwagon",
+      "metadata": {
+        "publisher": "Spectravideo",
+        "year": 1983
+      }
+    },
+    "checkers (usa)": {
+      "game_id": "checkers",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1980
+      }
+    },
+    "chess (europe)": {
+      "game_id": "video-chess",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "china syndrome (europe)": {
+      "game_id": "china-syndrome",
+      "metadata": {
+        "publisher": "Spectravideo",
+        "year": 1982
+      }
+    },
+    "china syndrome (usa)": {
+      "game_id": "china-syndrome",
+      "metadata": {
+        "publisher": "Spectravideo",
+        "year": 1982
+      }
+    },
+    "chopper command (europe)": {
+      "game_id": "chopper-command",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1982
+      }
+    },
+    "chopper command (usa)": {
+      "game_id": "chopper-command",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1982
+      }
+    },
+    "chuck norris superkicks (usa)": {
+      "game_id": "chuck-norris-superkicks",
+      "metadata": {
+        "publisher": "Xonox",
+        "year": 1983
+      }
+    },
+    "circus atari (europe)": {
+      "game_id": "circus-atari-circus",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "circus atari (japan, usa) (en)": {
+      "game_id": "circus-atari-circus",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "coco nuts (usa)": {
+      "game_id": "coco-nuts",
+      "metadata": {
+        "publisher": "Telesys",
+        "year": 1982
+      }
+    },
+    "codebreaker (europe)": {
+      "game_id": "codebreaker-code-breaker",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "codebreaker (usa)": {
+      "game_id": "codebreaker-code-breaker",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "color bar generator (usa)": {
+      "game_id": "color-bar-generator",
+      "metadata": {
+        "publisher": "Video Soft",
+        "year": 1984
+      }
+    },
+    "colors (europe) (proto)": {
+      "game_id": "colors",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "combat (europe)": {
+      "game_id": "combat-tank-plus",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1977
+      }
+    },
+    "combat two (usa) (proto)": {
+      "game_id": "combat-two",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
       }
     },
     "combat ~ tank-plus (usa)": {
@@ -42,38 +1015,3948 @@
         "publisher": "Atari"
       }
     },
+    "commando (europe)": {
+      "game_id": "commando",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1988
+      }
+    },
+    "commando raid (usa)": {
+      "game_id": "commando-raid",
+      "metadata": {
+        "publisher": "U.S. Games Corporation",
+        "year": 1982
+      }
+    },
+    "computer chess (usa) (proto)": {
+      "game_id": "computer-chess-prototype-19780707",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "condor attack (usa)": {
+      "game_id": "condor-attack",
+      "metadata": {
+        "publisher": "Ultravision",
+        "year": 1982
+      }
+    },
+    "confrontation (usa) (proto)": {
+      "game_id": "confrontation",
+      "metadata": {
+        "publisher": "TY Associates",
+        "year": 1983
+      }
+    },
+    "congo bongo (usa)": {
+      "game_id": "congo-bongo",
+      "metadata": {
+        "publisher": "Sega",
+        "year": 1983
+      }
+    },
+    "cookie monster munch (europe)": {
+      "game_id": "cookie-monster-munch",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "cookie monster munch (usa)": {
+      "game_id": "cookie-monster-munch",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "cosmic ark (usa)": {
+      "game_id": "cosmic-ark-imagic",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "cosmic ark (usa) (rev 1)": {
+      "game_id": "cosmic-ark-imagic",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "cosmic commuter (usa)": {
+      "game_id": "cosmic-commuter",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1984
+      }
+    },
+    "cosmic creeps (usa)": {
+      "game_id": "cosmic-creeps",
+      "metadata": {
+        "publisher": "Telesys",
+        "year": 1982
+      }
+    },
+    "cosmic swarm (usa)": {
+      "game_id": "cosmic-swarm",
+      "metadata": {
+        "publisher": "CommaVid",
+        "year": 1982
+      }
+    },
+    "crack'ed (usa) (proto)": {
+      "game_id": "crack-ed-prototype-19881128",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1988
+      }
+    },
+    "crackpots (usa)": {
+      "game_id": "crackpots",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "crash dive (usa)": {
+      "game_id": "crash-dive",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1983
+      }
+    },
+    "crazy climber (usa)": {
+      "game_id": "crazy-climber",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "cross force (europe)": {
+      "game_id": "cross-force",
+      "metadata": {
+        "publisher": "Spectravideo",
+        "year": 1982
+      }
+    },
+    "cross force (usa)": {
+      "game_id": "cross-force",
+      "metadata": {
+        "publisher": "Spectravideo",
+        "year": 1982
+      }
+    },
+    "crossbow (usa)": {
+      "game_id": "crossbow",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1987
+      }
+    },
+    "crypts of chaos (usa)": {
+      "game_id": "crypts-of-chaos",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1982
+      }
+    },
+    "crystal castles (europe)": {
+      "game_id": "crystal-castles",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "crystal castles (usa)": {
+      "game_id": "crystal-castles",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "cubicolor (usa) (proto)": {
+      "game_id": "cubicolor",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "custer's revenge (usa)": {
+      "game_id": "custer-s-revenge",
+      "metadata": {
+        "publisher": "American Multiple Industries",
+        "year": 1982
+      }
+    },
+    "dan kitchen's tomcat - the f-14 fighter simulator (europe)": {
+      "game_id": "f-14-tomcat",
+      "metadata": {
+        "publisher": "Absolute Entertainment",
+        "year": 1988
+      }
+    },
+    "dan kitchen's tomcat - the f-14 fighter simulator (usa)": {
+      "game_id": "tomcat-the-f-14-fighter-simulator",
+      "metadata": {
+        "publisher": "Absolute Entertainment",
+        "year": 1988
+      }
+    },
+    "dancing plate (europe) (puzzy)": {
+      "game_id": "dancing-plate-dancing-plates-tanzende-teller",
+      "metadata": {
+        "publisher": "Puzzy",
+        "year": 1982
+      }
+    },
+    "dark cavern (usa)": {
+      "game_id": "dark-cavern",
+      "metadata": {
+        "publisher": "M Network",
+        "year": 1982
+      }
+    },
+    "dark chambers (usa)": {
+      "game_id": "dark-chambers",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1988
+      }
+    },
+    "david crane's pitfall ii - lost caverns (usa)": {
+      "game_id": "pitfall-ii-lost-caverns",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "deadly duck (usa)": {
+      "game_id": "deadly-duck",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1982
+      }
+    },
+    "death trap (usa)": {
+      "game_id": "death-trap",
+      "metadata": {
+        "publisher": "Avalon Hill",
+        "year": 1983
+      }
+    },
+    "defender (europe)": {
+      "game_id": "defender",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "defender (usa)": {
+      "game_id": "defender",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "demolition herby (usa)": {
+      "game_id": "demolition-herby",
+      "metadata": {
+        "publisher": "Telesys",
+        "year": 1983
+      }
+    },
+    "demon attack (europe)": {
+      "game_id": "demon-attack",
+      "metadata": {
+        "year": 1982
+      }
+    },
+    "demon attack (usa) (rev 1)": {
+      "game_id": "demon-attack",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "demons to diamonds (usa)": {
+      "game_id": "demons-to-diamonds",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "depth charge (usa) (proto)": {
+      "game_id": "depth-charge",
+      "metadata": {
+        "publisher": "Amiga",
+        "year": 1983
+      }
+    },
+    "desert falcon (usa)": {
+      "game_id": "desert-falcon",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1987
+      }
+    },
+    "dice puzzle (europe)": {
+      "game_id": "dice-puzzle",
+      "metadata": {
+        "publisher": "Tang's Electronic Co.",
+        "year": 1983
+      }
+    },
+    "dice puzzle (usa)": {
+      "game_id": "dice-puzzle",
+      "metadata": {
+        "publisher": "Panda",
+        "year": 1983
+      }
+    },
+    "dig dug (usa)": {
+      "game_id": "dig-dug",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "dishaster (usa)": {
+      "game_id": "dishaster",
+      "metadata": {
+        "publisher": "Vidco",
+        "year": 1983
+      }
+    },
+    "dodge 'em (europe)": {
+      "game_id": "dodge-em-dodger-cars",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1987
+      }
+    },
+    "dodge 'em (europe) (rev 1)": {
+      "game_id": "dodge-em-dodger-cars",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "dodge 'em ~ dodger cars (usa)": {
+      "game_id": "dodge-em-dodger-cars",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "dolphin (usa)": {
+      "game_id": "dolphin",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "donald duck's speedboat (usa) (proto)": {
+      "game_id": "donald-duck-s-speedboat-prototype-19830412",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "donkey kong (usa)": {
+      "game_id": "donkey-kong",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1987
+      }
+    },
+    "donkey kong junior (australia) (en,de)": {
+      "game_id": "donkey-kong-junior",
+      "metadata": {
+        "publisher": "CBS Electronics",
+        "year": 1983
+      }
+    },
+    "donkey kong junior (usa)": {
+      "game_id": "donkey-kong-junior",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1987
+      }
+    },
+    "double dragon (usa)": {
+      "game_id": "double-dragon",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1989
+      }
+    },
+    "double dunk (europe)": {
+      "game_id": "double-dunk",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1989
+      }
+    },
+    "double dunk (usa)": {
+      "game_id": "double-dunk",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1989
+      }
+    },
+    "dragon defender (europe)": {
+      "game_id": "dragon-defender-pal-ariola",
+      "metadata": {
+        "publisher": "Suntek"
+      }
+    },
+    "dragonfire (usa)": {
+      "game_id": "dragonfire",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "dragster (europe)": {
+      "game_id": "dragster",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1980
+      }
+    },
+    "dragster (usa)": {
+      "game_id": "dragster",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1980
+      }
+    },
+    "dschungel boy (europe)": {
+      "game_id": "tom-boy-unknown",
+      "metadata": {
+        "publisher": "Suntek"
+      }
+    },
+    "dukes of hazzard (usa) (proto)": {
+      "game_id": "dukes-of-hazzard",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "dumbo's flying circus (usa) (proto)": {
+      "game_id": "dumbo-s-flying-circus-prototype-19850505",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "dune (usa) (proto)": {
+      "game_id": "dune-prototype-19840710",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "e.t. - the extra-terrestrial (usa)": {
+      "game_id": "e-t-the-extra-terrestrial",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "earth dies screaming, the (usa)": {
+      "game_id": "the-earth-dies-screaming",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1983
+      }
+    },
+    "eggomania (usa)": {
+      "game_id": "eggomania",
+      "metadata": {
+        "publisher": "U.S. Games Corporation",
+        "year": 1982
+      }
+    },
+    "elevator action (usa) (proto)": {
+      "game_id": "elevator-action",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "elf adventure (usa) (proto)": {
+      "game_id": "elf-adventure-prototype-19830525",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "eli's ladder (usa)": {
+      "game_id": "eli-s-ladder",
+      "metadata": {
+        "publisher": "Simage",
+        "year": 1982
+      }
+    },
+    "elk attack (usa) (proto)": {
+      "game_id": "elk-attack",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1987
+      }
+    },
+    "encounter at l-5 (usa)": {
+      "game_id": "encounter-at-l-5",
+      "metadata": {
+        "publisher": "Data Age",
+        "year": 1982
+      }
+    },
+    "enduro (europe)": {
+      "game_id": "enduro",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "enduro (usa)": {
+      "game_id": "enduro",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "ente und der wolf, die (germany)": {
+      "game_id": "die-ente-und-der-wolf",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "entity, the (usa) (proto)": {
+      "game_id": "the-entity",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1983
+      }
+    },
+    "entombed (usa)": {
+      "game_id": "entombed",
+      "metadata": {
+        "publisher": "U.S. Games Corporation",
+        "year": 1982
+      }
+    },
+    "espial (usa)": {
+      "game_id": "espial",
+      "metadata": {
+        "publisher": "Tigervision",
+        "year": 1984
+      }
+    },
+    "exocet (europe)": {
+      "game_id": "exocet",
+      "metadata": {
+        "publisher": "Tang's Electronic Co.",
+        "year": 1982
+      }
+    },
+    "fantastic voyage (usa)": {
+      "game_id": "fantastic-voyage",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1982
+      }
+    },
+    "fast eddie (usa)": {
+      "game_id": "fast-eddie",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1982
+      }
+    },
+    "fast food (usa)": {
+      "game_id": "fast-food",
+      "metadata": {
+        "publisher": "Telesys",
+        "year": 1982
+      }
+    },
+    "fatal run (usa)": {
+      "game_id": "fatal-run",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1989
+      }
+    },
+    "fathom (usa)": {
+      "game_id": "fathom",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1983
+      }
+    },
+    "feuerwehr im einsatz (germany)": {
+      "game_id": "feuerwehr-im-einsatz",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "final approach (usa)": {
+      "game_id": "final-approach",
+      "metadata": {
+        "publisher": "Apollo",
+        "year": 1982
+      }
+    },
+    "fire birds (europe)": {
+      "game_id": "fire-birds",
+      "metadata": {
+        "publisher": "ITT Family Games",
+        "year": 1983
+      }
+    },
+    "fire fighter (europe)": {
+      "game_id": "fire-fighter",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "fire fighter (usa)": {
+      "game_id": "fire-fighter",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "fire fly (usa)": {
+      "game_id": "fire-fly",
+      "metadata": {
+        "publisher": "Mythicon",
+        "year": 1983
+      }
+    },
+    "fire spinner (usa)": {
+      "game_id": "spinning-fireball-pal-unknown",
+      "metadata": {
+        "publisher": "ZiMAG",
+        "year": 1983
+      }
+    },
+    "fishing derby (usa)": {
+      "game_id": "fishing-derby",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1980
+      }
+    },
+    "flag capture ~ capture (usa)": {
+      "game_id": "flag-capture-capture",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "flash gordon (usa)": {
+      "game_id": "space-adventure",
+      "metadata": {
+        "publisher": "Zellers"
+      }
+    },
+    "football (usa)": {
+      "game_id": "football",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "forest (europe)": {
+      "game_id": "forest",
+      "metadata": {
+        "publisher": "Tang's Electronic Co.",
+        "year": 1983
+      }
+    },
+    "fox & goat (europe)": {
+      "game_id": "fox-goat",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "frankenstein's monster (usa)": {
+      "game_id": "frankenstein-s-monster",
+      "metadata": {
+        "publisher": "Data Age",
+        "year": 1983
+      }
+    },
+    "freeway (europe)": {
+      "game_id": "freeway",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1981
+      }
+    },
+    "freeway (usa)": {
+      "game_id": "freeway",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1981
+      }
+    },
+    "frog pond (usa) (proto)": {
+      "game_id": "frog-pond-prototype-19820827",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "frogger (usa)": {
+      "game_id": "frogger",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1982
+      }
+    },
+    "frogger ii - threeedeep! (usa)": {
+      "game_id": "frogger-ii-threeedeep",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1984
+      }
+    },
+    "frogs and flies (usa)": {
+      "game_id": "frogs-and-flies-frogs-n-flies",
+      "metadata": {
+        "publisher": "M Network",
+        "year": 1982
+      }
+    },
+    "front line (usa)": {
+      "game_id": "front-line",
+      "metadata": {
+        "publisher": "Coleco",
+        "year": 1984
+      }
+    },
+    "frostbite (usa)": {
+      "game_id": "frostbite",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "funky fish (usa) (proto)": {
+      "game_id": "funky-fish",
+      "metadata": {
+        "publisher": "UA Limited",
+        "year": 1983
+      }
+    },
+    "fussball (germany)": {
+      "game_id": "fussball",
+      "metadata": {
+        "publisher": "Ariola"
+      }
+    },
+    "g.i. joe - cobra strike (usa)": {
+      "game_id": "g-i-joe-cobra-strike",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "galaxian (usa)": {
+      "game_id": "galaxian",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "game of concentration, a (europe)": {
+      "game_id": "hunt-score-memory-match",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "gamma-attack (usa)": {
+      "game_id": "gamma-attack",
+      "metadata": {
+        "publisher": "Gammation",
+        "year": 1983
+      }
+    },
+    "gangster alley (europe)": {
+      "game_id": "gangster-alley",
+      "metadata": {
+        "publisher": "Spectravideo",
+        "year": 1982
+      }
+    },
+    "gangster alley (usa)": {
+      "game_id": "gangster-alley",
+      "metadata": {
+        "publisher": "Spectravideo",
+        "year": 1982
+      }
+    },
+    "garfield (usa) (proto)": {
+      "game_id": "garfield-prototype-19840621",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "gas hog (usa)": {
+      "game_id": "gas-hog",
+      "metadata": {
+        "publisher": "Spectravideo",
+        "year": 1983
+      }
+    },
+    "gauntlet (usa)": {
+      "game_id": "gauntlet",
+      "metadata": {
+        "publisher": "TY Associates",
+        "year": 1983
+      }
+    },
+    "ghost manor (usa)": {
+      "game_id": "ghost-manor",
+      "metadata": {
+        "publisher": "Xonox",
+        "year": 1983
+      }
+    },
+    "ghostbusters (usa)": {
+      "game_id": "ghostbusters",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1985
+      }
+    },
+    "ghostbusters ii (europe)": {
+      "game_id": "ghostbusters-ii",
+      "metadata": {
+        "publisher": "Salu",
+        "year": 1992
+      }
+    },
+    "gigolo (usa)": {
+      "game_id": "gigolo",
+      "metadata": {
+        "publisher": "PlayAround",
+        "year": 1982
+      }
+    },
+    "glacier patrol (usa)": {
+      "game_id": "glacier-patrol",
+      "metadata": {
+        "publisher": "Telegames",
+        "year": 1989
+      }
+    },
+    "glib - video word game (usa)": {
+      "game_id": "glib-video-word-game",
+      "metadata": {
+        "publisher": "Selchow & Righter",
+        "year": 1983
+      }
+    },
+    "golf (usa)": {
+      "game_id": "golf",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "good luck, charlie brown (usa) (proto)": {
+      "game_id": "good-luck-charlie-brown",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "gopher (usa)": {
+      "game_id": "gopher",
+      "metadata": {
+        "publisher": "U.S. Games Corporation",
+        "year": 1982
+      }
+    },
+    "gorf (europe)": {
+      "game_id": "gorf",
+      "metadata": {
+        "publisher": "CBS Electronics",
+        "year": 1982
+      }
+    },
+    "gorf (usa)": {
+      "game_id": "gorf",
+      "metadata": {
+        "publisher": "CBS Electronics",
+        "year": 1982
+      }
+    },
+    "grand prix (usa)": {
+      "game_id": "grand-prix",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1982
+      }
+    },
+    "gravitar (usa)": {
+      "game_id": "gravitar",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "great escape (europe)": {
+      "game_id": "asteroid-fire",
+      "metadata": {
+        "publisher": "Gem International Corp.",
+        "year": 1983
+      }
+    },
+    "great escape (usa)": {
+      "game_id": "great-escape",
+      "metadata": {
+        "year": 1983
+      }
+    },
+    "gremlins (usa)": {
+      "game_id": "gremlins",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "grover's music maker (usa) (proto)": {
+      "game_id": "grover-s-music-maker-prototype-19830118",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "guardian (usa)": {
+      "game_id": "guardian",
+      "metadata": {
+        "publisher": "Apollo",
+        "year": 1982
+      }
+    },
+    "gyruss (usa)": {
+      "game_id": "gyruss",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1984
+      }
+    },
+    "h.e.r.o. (usa)": {
+      "game_id": "h-e-r-o",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1984
+      }
+    },
+    "halloween (usa)": {
+      "game_id": "halloween",
+      "metadata": {
+        "publisher": "Wizard Video Games",
+        "year": 1983
+      }
+    },
+    "hangman ~ spelling (usa)": {
+      "game_id": "hangman-spelling",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "hard-head (usa) (proto)": {
+      "game_id": "hard-head-ntsc-prototype",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "harem (usa) (proto)": {
+      "game_id": "harem",
+      "metadata": {
+        "publisher": "Multivision",
+        "year": 1982
+      }
+    },
+    "haunted house (europe)": {
+      "game_id": "haunted-house",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "haunted house (usa)": {
+      "game_id": "haunted-house",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1981
+      }
+    },
+    "hell driver (europe)": {
+      "game_id": "racing-car",
+      "metadata": {
+        "publisher": "Home Vision",
+        "year": 1983
+      }
+    },
+    "hobo (usa) (proto)": {
+      "game_id": "hobo",
+      "metadata": {
+        "publisher": "UA Limited",
+        "year": 1983
+      }
+    },
+    "hole hunter (usa)": {
+      "game_id": "hole-hunter",
+      "metadata": {
+        "publisher": "Ariola"
+      }
+    },
+    "holey moley (usa) (proto)": {
+      "game_id": "holey-moley-prototype-19840229",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "home run ~ baseball (usa)": {
+      "game_id": "home-run-baseball",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "human cannonball ~ cannon man (usa)": {
+      "game_id": "human-cannonball-cannon-man",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "hunt & score ~ memory match (usa)": {
+      "game_id": "hunt-score-memory-match",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "i want my mommy (usa)": {
+      "game_id": "i-want-my-mommy",
+      "metadata": {
+        "publisher": "ZiMAG",
+        "year": 1983
+      }
+    },
+    "i.q. memory teaser (europe)": {
+      "game_id": "i-q-memory-teaser",
+      "metadata": {
+        "publisher": "Suntek"
+      }
+    },
+    "ice hockey (usa)": {
+      "game_id": "ice-hockey-le-hockey-sur-glace",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1981
+      }
+    },
+    "ikari warriors (usa)": {
+      "game_id": "ikari-warriors",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1989
+      }
+    },
+    "immies & aggies (usa) (proto)": {
+      "game_id": "immies-aggies",
+      "metadata": {
+        "publisher": "ZiMAG",
+        "year": 1983
+      }
+    },
+    "indy 500 (europe)": {
+      "game_id": "indy-500-race",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1977
+      }
+    },
+    "indy 500 ~ race (usa)": {
+      "game_id": "indy-500-race",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1977
+      }
+    },
+    "infiltrate (usa)": {
+      "game_id": "infiltrate",
+      "metadata": {
+        "publisher": "Apollo",
+        "year": 1981
+      }
+    },
+    "international soccer (usa)": {
+      "game_id": "international-soccer",
+      "metadata": {
+        "publisher": "M Network",
+        "year": 1982
+      }
+    },
+    "ixion (usa) (proto)": {
+      "game_id": "ixion",
+      "metadata": {
+        "publisher": "Sega",
+        "year": 1984
+      }
+    },
+    "james bond 007 (usa)": {
+      "game_id": "james-bond-007",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "jawbreaker (usa)": {
+      "game_id": "jawbreaker",
+      "metadata": {
+        "publisher": "Tigervision",
+        "year": 1982
+      }
+    },
+    "journey escape (usa)": {
+      "game_id": "journey-escape",
+      "metadata": {
+        "publisher": "Data Age",
+        "year": 1982
+      }
+    },
+    "joust (usa)": {
+      "game_id": "joust",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "jr. pac-man (usa)": {
+      "game_id": "jr-pac-man",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "jungle fever (usa)": {
+      "game_id": "jungle-fever",
+      "metadata": {
+        "publisher": "PlayAround",
+        "year": 1982
+      }
+    },
+    "jungle hunt (usa)": {
+      "game_id": "jungle-hunt",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "kabobber (usa) (proto)": {
+      "game_id": "kabobber-prototype-19830725",
+      "metadata": {
+        "publisher": "Activision"
+      }
+    },
+    "kaboom! (usa)": {
+      "game_id": "kaboom",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1981
+      }
+    },
+    "kamikaze saucers (usa) (proto)": {
+      "game_id": "kamikaze-saucers",
+      "metadata": {
+        "publisher": "Syncro",
+        "year": 1983
+      }
+    },
+    "kangaroo (usa)": {
+      "game_id": "kangaroo",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "karate (usa)": {
+      "game_id": "karate",
+      "metadata": {
+        "publisher": "Ultravision",
+        "year": 1982
+      }
+    },
+    "keystone kapers (usa)": {
+      "game_id": "keystone-kapers",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "king kong (usa)": {
+      "game_id": "king-kong",
+      "metadata": {
+        "publisher": "Tigervision",
+        "year": 1982
+      }
+    },
+    "klax (usa)": {
+      "game_id": "klax",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1990
+      }
+    },
+    "kleine bar, der (germany)": {
+      "game_id": "der-kleine-baer",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "knight on the town (usa)": {
+      "game_id": "knight-on-the-town",
+      "metadata": {
+        "publisher": "PlayAround",
+        "year": 1982
+      }
+    },
+    "kool-aid man (usa)": {
+      "game_id": "kool-aid-man",
+      "metadata": {
+        "publisher": "M Network",
+        "year": 1983
+      }
+    },
+    "krull (usa)": {
+      "game_id": "krull",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "kung fu superkicks (europe)": {
+      "game_id": "kung-fu-superkicks-pursuit-of-the-ninja",
+      "metadata": {
+        "publisher": "Telegames",
+        "year": 1989
+      }
+    },
+    "kung-fu master (usa)": {
+      "game_id": "kung-fu-master",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1987
+      }
+    },
+    "kyphus (usa) (proto)": {
+      "game_id": "kyphus",
+      "metadata": {
+        "publisher": "Apollo",
+        "year": 1982
+      }
+    },
+    "laaser voley (europe) (pirate)": {
+      "game_id": "weltraumtunnel",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "labyrinth (europe)": {
+      "game_id": "labyrinth",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "lady in wading (usa)": {
+      "game_id": "lady-in-wading",
+      "metadata": {
+        "publisher": "PlayAround",
+        "year": 1982
+      }
+    },
+    "laser blast (usa)": {
+      "game_id": "laser-blast",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1981
+      }
+    },
+    "laser gates (europe)": {
+      "game_id": "laser-gates",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1983
+      }
+    },
+    "laser gates (usa)": {
+      "game_id": "laser-gates",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1983
+      }
+    },
+    "lasercade (usa) (proto)": {
+      "game_id": "lasercade",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1983
+      }
+    },
+    "lilly adventure (europe)": {
+      "game_id": "lilly-adventure",
+      "metadata": {
+        "publisher": "Home Vision",
+        "year": 1983
+      }
+    },
+    "lochjaw (usa)": {
+      "game_id": "lochjaw",
+      "metadata": {
+        "publisher": "Apollo",
+        "year": 1981
+      }
+    },
+    "lock 'n' chase (usa)": {
+      "game_id": "lock-n-chase",
+      "metadata": {
+        "publisher": "M Network",
+        "year": 1982
+      }
+    },
+    "lock'n'chase (europe)": {
+      "game_id": "lock-n-chase",
+      "metadata": {
+        "publisher": "Telegames",
+        "year": 1989
+      }
+    },
+    "london blitz (usa)": {
+      "game_id": "london-blitz",
+      "metadata": {
+        "publisher": "Avalon Hill",
+        "year": 1983
+      }
+    },
+    "looping (usa) (proto)": {
+      "game_id": "looping",
+      "metadata": {
+        "publisher": "Coleco",
+        "year": 1983
+      }
+    },
+    "lord of the rings, the - journey to rivendell (usa) (proto)": {
+      "game_id": "the-lord-of-the-rings-journey-to-rivendell",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "lost luggage (usa)": {
+      "game_id": "lost-luggage",
+      "metadata": {
+        "publisher": "Apollo",
+        "year": 1981
+      }
+    },
+    "m.a.d. (usa)": {
+      "game_id": "m-a-d",
+      "metadata": {
+        "publisher": "U.S. Games Corporation",
+        "year": 1982
+      }
+    },
+    "m.a.s.h (usa)": {
+      "game_id": "m-a-s-h",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1983
+      }
+    },
+    "magicard (usa)": {
+      "game_id": "magicard",
+      "metadata": {
+        "publisher": "CommaVid",
+        "year": 1981
+      }
+    },
+    "malagai (usa)": {
+      "game_id": "malagai",
+      "metadata": {
+        "publisher": "TY Associates",
+        "year": 1983
+      }
+    },
+    "mangia' (usa)": {
+      "game_id": "mangia",
+      "metadata": {
+        "publisher": "Spectravideo",
+        "year": 1983
+      }
+    },
+    "marauder (usa)": {
+      "game_id": "marauder",
+      "metadata": {
+        "publisher": "Tigervision",
+        "year": 1982
+      }
+    },
+    "marine wars (usa)": {
+      "game_id": "marine-wars",
+      "metadata": {
+        "publisher": "Konami",
+        "year": 1983
+      }
+    },
+    "marineflieger (europe)": {
+      "game_id": "marineflieger-river-raid-ii",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "mario bros. (usa)": {
+      "game_id": "mario-bros",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "master builder (usa)": {
+      "game_id": "master-builder",
+      "metadata": {
+        "publisher": "Spectravideo",
+        "year": 1983
+      }
+    },
+    "masters of the universe - the power of he-man (usa)": {
+      "game_id": "masters-of-the-universe-the-power-of-he-man",
+      "metadata": {
+        "publisher": "M Network",
+        "year": 1983
+      }
+    },
+    "math gran prix (europe)": {
+      "game_id": "math-gran-prix",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "math gran prix (usa)": {
+      "game_id": "math-gran-prix",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "maze craze - a game of cops 'n robbers ~ maze mania - a game of cops 'n robbers (usa)": {
+      "game_id": "maze-craze-a-game-of-cops-n-robbers-maze-mania-a-game-of-cops-n-robbers",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "mcdonald's - golden arches adventure (usa) (proto)": {
+      "game_id": "mcdonald-s-golden-arches-adventure-prototype-19830606",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "mega force (usa)": {
+      "game_id": "mega-force",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1982
+      }
+    },
+    "megaboy (usa)": {
+      "game_id": "megaboy",
+      "metadata": {
+        "publisher": "Dynacom"
+      }
+    },
+    "megamania - a space nightmare (usa)": {
+      "game_id": "megamania-a-space-nightmare",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1982
+      }
+    },
+    "mein weg (germany) (en)": {
+      "game_id": "mein-weg-my-way",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "meltdown (usa) (proto)": {
+      "game_id": "meltdown",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1983
+      }
+    },
+    "meteor defense (europe)": {
+      "game_id": "astrowar",
+      "metadata": {
+        "publisher": "Home Vision",
+        "year": 1983
+      }
+    },
+    "midnight magic (europe)": {
+      "game_id": "midnight-magic",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "midnight magic (usa)": {
+      "game_id": "midnight-magic",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "millipede (usa)": {
+      "game_id": "millipede",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "mind maze (usa)": {
+      "game_id": "mind-maze-prototype-19841010",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "miner 2049er - starring bounty bob (europe)": {
+      "game_id": "miner-2049er-starring-bounty-bob",
+      "metadata": {
+        "publisher": "Tigervision",
+        "year": 1982
+      }
+    },
+    "miner 2049er volume ii (usa)": {
+      "game_id": "miner-2049er-volume-ii",
+      "metadata": {
+        "publisher": "Tigervision",
+        "year": 1983
+      }
+    },
+    "mines of minos (usa)": {
+      "game_id": "mines-of-minos",
+      "metadata": {
+        "publisher": "CommaVid",
+        "year": 1982
+      }
+    },
+    "miniature golf (europe)": {
+      "game_id": "miniature-golf-arcade-golf",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "miniature golf ~ arcade golf (usa)": {
+      "game_id": "miniature-golf-arcade-golf",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "miss piggy's wedding (usa) (proto)": {
+      "game_id": "miss-piggy-s-wedding-prototype-19830624",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
     "missile command (europe)": {
       "game_id": "missile-command",
       "metadata": {
-        "publisher": "Atari"
+        "publisher": "Atari",
+        "year": 1981
       }
     },
     "missile command (usa)": {
       "game_id": "missile-command",
       "metadata": {
-        "publisher": "Atari"
+        "publisher": "Atari",
+        "year": 1981
+      }
+    },
+    "missile control (europe)": {
+      "game_id": "missile-command",
+      "metadata": {
+        "publisher": "Video Gems",
+        "year": 1983
+      }
+    },
+    "mission 3,000 a.d. (usa)": {
+      "game_id": "mission-3-000-a-d-mission-3000",
+      "metadata": {
+        "publisher": "Bit Corporation",
+        "year": 1983
+      }
+    },
+    "mission 3000 (europe)": {
+      "game_id": "mission-3-000-a-d-mission-3000",
+      "metadata": {
+        "publisher": "Bit Corporation",
+        "year": 1983
+      }
+    },
+    "mission survive (europe)": {
+      "game_id": "mission-survive",
+      "metadata": {
+        "publisher": "Video Gems",
+        "year": 1983
+      }
+    },
+    "mogul maniac (usa)": {
+      "game_id": "mogul-maniac",
+      "metadata": {
+        "publisher": "Amiga",
+        "year": 1983
+      }
+    },
+    "monster cise (usa) (proto)": {
+      "game_id": "monster-cise",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "montezuma's revenge - featuring panama joe (usa)": {
+      "game_id": "montezuma-s-revenge-featuring-panama-joe",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1984
+      }
+    },
+    "moon patrol (usa)": {
+      "game_id": "moon-patrol",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "moonsweeper (usa)": {
+      "game_id": "moonsweeper",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1983
+      }
+    },
+    "motocross (europe) (quelle)": {
+      "game_id": "motocross-motorcross-motocross",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "motocross (europe) (suntek)": {
+      "game_id": "motocross-motorcross-motocross",
+      "metadata": {
+        "publisher": "Suntek"
+      }
+    },
+    "motocross racer (usa)": {
+      "game_id": "motocross-racer",
+      "metadata": {
+        "publisher": "Xonox",
+        "year": 1983
+      }
+    },
+    "motorodeo (usa)": {
+      "game_id": "motorodeo",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1990
+      }
+    },
+    "mountain king (usa)": {
+      "game_id": "mountain-king",
+      "metadata": {
+        "publisher": "CBS Electronics",
+        "year": 1983
+      }
+    },
+    "mountain man (europe)": {
+      "game_id": "mountain-man",
+      "metadata": {
+        "year": 1983
+      }
+    },
+    "mouse trap (europe)": {
+      "game_id": "mouse-trap",
+      "metadata": {
+        "publisher": "CBS Electronics",
+        "year": 1982
+      }
+    },
+    "mouse trap (usa)": {
+      "game_id": "mouse-trap",
+      "metadata": {
+        "publisher": "Coleco",
+        "year": 1982
+      }
+    },
+    "mr. do! (usa)": {
+      "game_id": "mr-do",
+      "metadata": {
+        "publisher": "Coleco",
+        "year": 1983
+      }
+    },
+    "mr. postman (europe)": {
+      "game_id": "mr-postman-digitel",
+      "metadata": {
+        "publisher": "Bit Corporation",
+        "year": 1983
+      }
+    },
+    "mr. t + moderne ritter, der (europe) (en,de)": {
+      "game_id": "der-moderne-ritter-mr-t",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "ms. pac-man (usa)": {
+      "game_id": "ms-pac-man",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "music machine, the (usa)": {
+      "game_id": "the-music-machine",
+      "metadata": {
+        "publisher": "Sparrow",
+        "year": 1983
+      }
+    },
+    "my golf (germany) (en,de)": {
+      "game_id": "my-golf",
+      "metadata": {
+        "publisher": "HES",
+        "year": 1990
+      }
+    },
+    "mysterious thief, a (usa) (proto)": {
+      "game_id": "a-mysterious-thief",
+      "metadata": {
+        "publisher": "ZiMAG",
+        "year": 1983
+      }
+    },
+    "name this game (usa)": {
+      "game_id": "name-this-game",
+      "metadata": {
+        "publisher": "U.S. Games Corporation",
+        "year": 1982
+      }
+    },
+    "night driver (europe)": {
+      "game_id": "night-driver",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "night driver (usa)": {
+      "game_id": "night-driver",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "nightmare (europe)": {
+      "game_id": "nightmare",
+      "metadata": {
+        "publisher": "Tang's Electronic Co.",
+        "year": 1983
+      }
+    },
+    "no escape! (usa)": {
+      "game_id": "no-escape",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "nuts (europe)": {
+      "game_id": "nuts",
+      "metadata": {
+        "publisher": "TechnoVision",
+        "year": 1983
+      }
+    },
+    "o monstro marinho (europe)": {
+      "game_id": "seamonster-monstre-des-mers",
+      "metadata": {
+        "publisher": "Puzzy",
+        "year": 1982
+      }
+    },
+    "obelix (usa)": {
+      "game_id": "obelix",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "off the wall (usa)": {
+      "game_id": "off-the-wall",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1989
+      }
+    },
+    "off your rocker (usa) (proto)": {
+      "game_id": "off-your-rocker",
+      "metadata": {
+        "publisher": "Amiga",
+        "year": 1983
+      }
+    },
+    "oink! (usa)": {
+      "game_id": "oink",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1982
+      }
+    },
+    "omega race (usa)": {
+      "game_id": "omega-race",
+      "metadata": {
+        "publisher": "CBS Electronics",
+        "year": 1983
+      }
+    },
+    "open sesame (europe) (goliath)": {
+      "game_id": "open-sesame",
+      "metadata": {
+        "publisher": "Puzzy / Bit Corporation",
+        "year": 1983
+      }
+    },
+    "oscar's trash race (usa)": {
+      "game_id": "oscar-s-trash-race",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "othello (europe)": {
+      "game_id": "othello",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1981
+      }
+    },
+    "othello (usa)": {
+      "game_id": "othello",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1981
+      }
+    },
+    "out of control (usa)": {
+      "game_id": "out-of-control",
+      "metadata": {
+        "publisher": "Avalon Hill",
+        "year": 1983
+      }
+    },
+    "outlaw (europe)": {
+      "game_id": "outlaw-gunslinger",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "outlaw ~ gunslinger (usa)": {
+      "game_id": "outlaw-gunslinger",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "pac-kong (germany)": {
+      "game_id": "pac-kong-pal-goliath",
+      "metadata": {
+        "publisher": "Suntek"
+      }
+    },
+    "pac-man (europe)": {
+      "game_id": "pac-man",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "pac-man (usa)": {
+      "game_id": "pac-man",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "panda chase (europe)": {
+      "game_id": "panda-chase",
+      "metadata": {
+        "publisher": "Home Vision",
+        "year": 1983
+      }
+    },
+    "parachute (europe)": {
+      "game_id": "parachute",
+      "metadata": {
+        "publisher": "Home Vision",
+        "year": 1983
+      }
+    },
+    "peek-a-boo (usa) (proto)": {
+      "game_id": "peek-a-boo",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "pengo (usa)": {
+      "game_id": "pengo",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "pete rose baseball (usa)": {
+      "game_id": "pete-rose-baseball",
+      "metadata": {
+        "publisher": "Absolute Entertainment",
+        "year": 1988
+      }
+    },
+    "peter penguin (europe)": {
+      "game_id": "peter-penguin",
+      "metadata": {
+        "publisher": "ITT Family Games",
+        "year": 1983
+      }
+    },
+    "phantom tank (europe)": {
+      "game_id": "phantom-tank-phantom-panzer",
+      "metadata": {
+        "publisher": "Puzzy",
+        "year": 1982
+      }
+    },
+    "phantom ufo (usa)": {
+      "game_id": "phantom-ufo",
+      "metadata": {
+        "publisher": "Bit Corporation",
+        "year": 1983
+      }
+    },
+    "phantom-panzer + phantom tank (germany)": {
+      "game_id": "phantom-tank-phantom-panzer",
+      "metadata": {
+        "publisher": "Bit Corporation",
+        "year": 1982
+      }
+    },
+    "pharaoh's curse (europe)": {
+      "game_id": "pharaoh-s-curse",
+      "metadata": {
+        "publisher": "TechnoVision",
+        "year": 1983
+      }
+    },
+    "phoenix (usa)": {
+      "game_id": "phoenix",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "pick 'n' pile (europe)": {
+      "game_id": "pick-n-pile",
+      "metadata": {
+        "publisher": "Ubi Soft",
+        "year": 1990
+      }
+    },
+    "pick up (usa) (proto)": {
+      "game_id": "pick-up",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1983
+      }
+    },
+    "picnic (usa)": {
+      "game_id": "picnic",
+      "metadata": {
+        "publisher": "U.S. Games Corporation",
+        "year": 1982
+      }
+    },
+    "piece o' cake (usa)": {
+      "game_id": "piece-o-cake",
+      "metadata": {
+        "publisher": "U.S. Games Corporation",
+        "year": 1982
+      }
+    },
+    "pigs in space - starring miss piggy (usa)": {
+      "game_id": "pigs-in-space-starring-miss-piggy",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
       }
     },
     "pitfall! - pitfall harry's jungle adventure (usa)": {
       "game_id": "pitfall",
       "metadata": {
+        "publisher": "Activision",
+        "year": 1982
+      }
+    },
+    "pizza chef (usa) (proto)": {
+      "game_id": "pizza-chef",
+      "metadata": {
+        "publisher": "ZiMAG",
+        "year": 1983
+      }
+    },
+    "planet of the apes (usa) (proto)": {
+      "game_id": "planet-of-the-apes",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1983
+      }
+    },
+    "planet patrol (usa)": {
+      "game_id": "planet-patrol",
+      "metadata": {
+        "publisher": "Spectravideo",
+        "year": 1982
+      }
+    },
+    "plaque attack (usa)": {
+      "game_id": "plaque-attack",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "pleiades (usa) (proto 1) (1983-xx-xx)": {
+      "game_id": "pleiades",
+      "metadata": {
+        "publisher": "UA Limited",
+        "year": 1983
+      }
+    },
+    "polaris (usa)": {
+      "game_id": "polaris",
+      "metadata": {
+        "publisher": "Tigervision",
+        "year": 1983
+      }
+    },
+    "polo (usa) (proto)": {
+      "game_id": "polo",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "pompeii (usa) (proto)": {
+      "game_id": "pompeii",
+      "metadata": {
+        "publisher": "Apollo",
+        "year": 1983
+      }
+    },
+    "pooyan (europe)": {
+      "game_id": "pooyan",
+      "metadata": {
+        "publisher": "Gakken",
+        "year": 1983
+      }
+    },
+    "pooyan (usa)": {
+      "game_id": "pooyan",
+      "metadata": {
+        "publisher": "Konami",
+        "year": 1983
+      }
+    },
+    "popeye (europe)": {
+      "game_id": "popeye",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "popeye (usa)": {
+      "game_id": "popeye",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "porky's (usa)": {
+      "game_id": "porky-s",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1983
+      }
+    },
+    "pressure cooker (usa)": {
+      "game_id": "pressure-cooker",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "private eye (usa)": {
+      "game_id": "private-eye",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "pygmy (europe)": {
+      "game_id": "pygmy",
+      "metadata": {
+        "year": 1983
+      }
+    },
+    "q-bert (europe)": {
+      "game_id": "q-bert",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "q-bert (usa)": {
+      "game_id": "q-bert",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "q-bert's qubes (usa)": {
+      "game_id": "q-bert-s-qubes",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1984
+      }
+    },
+    "quadrun (usa)": {
+      "game_id": "quadrun",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "quadrun (usa, europe) (atari anthology)": {
+      "game_id": "quadrun",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "quest for quintana roo (usa)": {
+      "game_id": "quest-for-quintana-roo",
+      "metadata": {
+        "publisher": "Sunrise Software",
+        "year": 1984
+      }
+    },
+    "quick step (europe)": {
+      "game_id": "quick-step",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1983
+      }
+    },
+    "quick step! (usa)": {
+      "game_id": "quick-step",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1983
+      }
+    },
+    "r2d tank (usa) (proto)": {
+      "game_id": "r2d-tank",
+      "metadata": {
+        "publisher": "UA Limited",
+        "year": 1983
+      }
+    },
+    "racquetball (usa)": {
+      "game_id": "racquetball",
+      "metadata": {
+        "publisher": "Apollo",
+        "year": 1981
+      }
+    },
+    "radar (usa)": {
+      "game_id": "cruise-missile",
+      "metadata": {
+        "publisher": "Froggo",
+        "year": 1987
+      }
+    },
+    "radar lock (usa)": {
+      "game_id": "radar-lock",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1989
+      }
+    },
+    "raft rider (usa)": {
+      "game_id": "raft-rider",
+      "metadata": {
+        "publisher": "U.S. Games Corporation",
+        "year": 1982
+      }
+    },
+    "raiders of the lost ark (usa)": {
+      "game_id": "raiders-of-the-lost-ark",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "ram it (usa)": {
+      "game_id": "ram-it",
+      "metadata": {
+        "publisher": "Telesys",
+        "year": 1982
+      }
+    },
+    "rampage! (usa)": {
+      "game_id": "rampage",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1989
+      }
+    },
+    "raumpatrouille (usa)": {
+      "game_id": "ufo-patrol",
+      "metadata": {
+        "publisher": "Suntek"
+      }
+    },
+    "reactor (usa)": {
+      "game_id": "reactor",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1982
+      }
+    },
+    "realsports baseball (usa, europe) (en,fr,de,es,it)": {
+      "game_id": "realsports-baseball",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "realsports basketball (europe) (proto)": {
+      "game_id": "realsports-basketball",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "realsports boxing (europe)": {
+      "game_id": "realsports-boxing",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1987
+      }
+    },
+    "realsports boxing (usa, europe) (en,fr,de,es,it)": {
+      "game_id": "realsports-boxing",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1987
+      }
+    },
+    "realsports football (usa, europe) (en,fr,de,es,it)": {
+      "game_id": "realsports-football",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "realsports soccer (usa, europe) (en,fr,de,es,it)": {
+      "game_id": "realsports-soccer-football-realsports-soccer",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "realsports tennis (usa, europe) (en,fr,de,es,it)": {
+      "game_id": "realsports-tennis",
+      "metadata": {
+        "year": 1983
+      }
+    },
+    "realsports volleyball (europe)": {
+      "game_id": "realsports-volleyball",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "realsports volleyball (usa, europe) (en,fr,de,es,it)": {
+      "game_id": "realsports-volleyball",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "rescue terra i (usa)": {
+      "game_id": "rescue-terra-i",
+      "metadata": {
+        "publisher": "VentureVision",
+        "year": 1982
+      }
+    },
+    "revenge of the beefsteak tomatoes (usa)": {
+      "game_id": "revenge-of-the-beefsteak-tomatoes",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1982
+      }
+    },
+    "riddle of the sphinx (europe)": {
+      "game_id": "riddle-of-the-sphinx",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "riddle of the sphinx (usa)": {
+      "game_id": "riddle-of-the-sphinx",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "river patrol (usa)": {
+      "game_id": "river-patrol",
+      "metadata": {
+        "publisher": "Tigervision",
+        "year": 1984
+      }
+    },
+    "river raid (europe)": {
+      "game_id": "river-raid",
+      "metadata": {
+        "publisher": "Polyvox"
+      }
+    },
+    "river raid (usa)": {
+      "game_id": "river-raid",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1982
+      }
+    },
+    "river raid ii (usa)": {
+      "game_id": "river-raid-ii",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1988
+      }
+    },
+    "road runner (usa)": {
+      "game_id": "road-runner",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1989
+      }
+    },
+    "robin hood (usa)": {
+      "game_id": "robin-hood",
+      "metadata": {
+        "publisher": "Xonox",
+        "year": 1983
+      }
+    },
+    "robot tank (usa)": {
+      "game_id": "robot-tank",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "roc 'n rope (usa)": {
+      "game_id": "roc-n-rope",
+      "metadata": {
+        "publisher": "Coleco",
+        "year": 1984
+      }
+    },
+    "rocky & bullwinkle (usa) (proto)": {
+      "game_id": "rocky-bullwinkle-prototype-19830420",
+      "metadata": {
+        "publisher": "M Network"
+      }
+    },
+    "room of doom (europe)": {
+      "game_id": "room-of-doom",
+      "metadata": {
+        "publisher": "CommaVid",
+        "year": 1982
+      }
+    },
+    "room of doom (usa)": {
+      "game_id": "room-of-doom",
+      "metadata": {
+        "publisher": "CommaVid",
+        "year": 1982
+      }
+    },
+    "rubik's cube (usa)": {
+      "game_id": "rubik-s-cube",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "rubik's cube 3-d (usa) (proto)": {
+      "game_id": "rubik-s-cube-3-d",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "rush hour (usa) (proto)": {
+      "game_id": "rush-hour",
+      "metadata": {
+        "publisher": "Commavid",
+        "year": 1983
+      }
+    },
+    "save mary! (usa) (proto)": {
+      "game_id": "save-mary-prototype-19891121",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1989
+      }
+    },
+    "save our ship (europe)": {
+      "game_id": "save-our-ship",
+      "metadata": {
+        "publisher": "TechnoVision",
+        "year": 1983
+      }
+    },
+    "save the whales (usa) (proto)": {
+      "game_id": "save-the-whales",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1983
+      }
+    },
+    "scrmnn (usa) (proto)": {
+      "game_id": "unknown-activision-game-1-prototype-19821022",
+      "metadata": {
         "publisher": "Activision"
+      }
+    },
+    "sea battle (usa)": {
+      "game_id": "sea-battle",
+      "metadata": {
+        "publisher": "M Network",
+        "year": 1983
+      }
+    },
+    "sea hawk (usa)": {
+      "game_id": "seahawk",
+      "metadata": {
+        "publisher": "Sancho",
+        "year": 1987
+      }
+    },
+    "sea hunt ~ scuba diver (usa)": {
+      "game_id": "sea-hunt-cce",
+      "metadata": {
+        "publisher": "Sancho",
+        "year": 1987
+      }
+    },
+    "sea monster (usa)": {
+      "game_id": "seamonster-monstre-des-mers",
+      "metadata": {
+        "publisher": "CCE",
+        "year": 1983
+      }
+    },
+    "seahawk (europe)": {
+      "game_id": "seahawk",
+      "metadata": {
+        "publisher": "Tang's Electronic Co.",
+        "year": 1982
+      }
+    },
+    "seaquest (usa)": {
+      "game_id": "seaquest",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "seaquest - international edition (europe)": {
+      "game_id": "seaquest",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "secret agent (usa) (proto)": {
+      "game_id": "secret-agent",
+      "metadata": {
+        "publisher": "Data Age",
+        "year": 1983
+      }
+    },
+    "secret quest (usa)": {
+      "game_id": "secret-quest",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1989
+      }
+    },
+    "see saw (europe)": {
+      "game_id": "see-saw",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "sentinel (usa)": {
+      "game_id": "sentinel",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1990
+      }
+    },
+    "sesam offne dich! (germany)": {
+      "game_id": "open-sesame",
+      "metadata": {
+        "publisher": "Bit Corporation",
+        "year": 1982
+      }
+    },
+    "shootin' gallery (europe) (proto)": {
+      "game_id": "shootin-gallery",
+      "metadata": {
+        "publisher": "Imagic"
+      }
+    },
+    "shootin' gallery (usa)": {
+      "game_id": "shootin-gallery",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "shooting arcade (usa) (proto)": {
+      "game_id": "shooting-arcade-prototype-19890919",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1989
+      }
+    },
+    "shuttle orbiter (usa)": {
+      "game_id": "shuttle-orbiter",
+      "metadata": {
+        "publisher": "Avalon Hill",
+        "year": 1983
+      }
+    },
+    "sinistar (usa) (proto)": {
+      "game_id": "sinistar-prototype-19840213",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "sir lancelot (europe)": {
+      "game_id": "sir-lancelot",
+      "metadata": {
+        "publisher": "Xonox",
+        "year": 1983
+      }
+    },
+    "sir lancelot (usa)": {
+      "game_id": "sir-lancelot",
+      "metadata": {
+        "publisher": "Xonox",
+        "year": 1983
+      }
+    },
+    "six pack (usa) (proto)": {
+      "game_id": "unknown-universal-game",
+      "metadata": {
+        "publisher": "Universal",
+        "year": 1983
+      }
+    },
+    "skate boardin' (usa)": {
+      "game_id": "skate-boardin",
+      "metadata": {
+        "publisher": "Absolute Entertainment",
+        "year": 1987
+      }
+    },
+    "skeet shoot (usa)": {
+      "game_id": "skeet-shoot",
+      "metadata": {
+        "publisher": "Apollo",
+        "year": 1981
+      }
+    },
+    "ski hunt (europe)": {
+      "game_id": "ski-hunt",
+      "metadata": {
+        "publisher": "Home Vision",
+        "year": 1983
+      }
+    },
+    "ski run (europe)": {
+      "game_id": "ski-run",
+      "metadata": {
+        "publisher": "Suntek"
+      }
+    },
+    "skiing (usa)": {
+      "game_id": "skiing-le-ski",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1980
+      }
+    },
+    "skindiver (europe)": {
+      "game_id": "aquatak",
+      "metadata": {
+        "publisher": "John Sands Electronics",
+        "year": 1983
+      }
+    },
+    "sky alien ~ assault (europe)": {
+      "game_id": "sky-alien",
+      "metadata": {
+        "publisher": "Home Vision",
+        "year": 1983
+      }
+    },
+    "sky diver (europe)": {
+      "game_id": "sky-diver-dare-diver",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "sky diver ~ dare diver (usa)": {
+      "game_id": "sky-diver-dare-diver",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "sky jinks (usa)": {
+      "game_id": "sky-jinks",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1982
+      }
+    },
+    "sky patrol (usa) (proto)": {
+      "game_id": "sky-patrol",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "sky skipper (europe)": {
+      "game_id": "sky-skipper",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "sky skipper (usa)": {
+      "game_id": "sky-skipper",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "skydiver (europe)": {
+      "game_id": "vom-himmel-durch-die-hoelle",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "slot machine ~ slots (usa)": {
+      "game_id": "slot-machine-slots",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "slot racers (europe)": {
+      "game_id": "slot-racers-maze",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "slot racers ~ maze (usa)": {
+      "game_id": "slot-racers-maze",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "smurf - rescue in gargamel's castle (usa)": {
+      "game_id": "smurf-rescue-in-gargamel-s-castle",
+      "metadata": {
+        "publisher": "Coleco",
+        "year": 1982
+      }
+    },
+    "smurfs save the day (usa)": {
+      "game_id": "smurfs-save-the-day",
+      "metadata": {
+        "publisher": "Coleco",
+        "year": 1983
+      }
+    },
+    "snail against squirrel (europe)": {
+      "game_id": "snail-against-squirrel-schnecke-gegen-eichhoernchen",
+      "metadata": {
+        "publisher": "Bit Corporation",
+        "year": 1983
+      }
+    },
+    "sneak 'n peek (usa)": {
+      "game_id": "sneak-n-peek",
+      "metadata": {
+        "publisher": "U.S. Games Corporation",
+        "year": 1982
+      }
+    },
+    "snoopy and the red baron (usa)": {
+      "game_id": "snoopy-and-the-red-baron",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "snow white and the seven dwarfs (usa) (proto)": {
+      "game_id": "snow-white-and-the-seven-dwarfs-prototype-19830209",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "solar fox (usa)": {
+      "game_id": "solar-fox",
+      "metadata": {
+        "publisher": "CBS Electronics",
+        "year": 1983
+      }
+    },
+    "solar storm (usa)": {
+      "game_id": "solar-storm",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1983
+      }
+    },
+    "solaris (usa)": {
+      "game_id": "solaris",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1986
+      }
+    },
+    "sorcerer (usa)": {
+      "game_id": "sorcerer",
+      "metadata": {
+        "publisher": "Mythicon",
+        "year": 1983
+      }
+    },
+    "sorcerer's apprentice (usa)": {
+      "game_id": "sorcerer-s-apprentice",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "space attack (usa)": {
+      "game_id": "space-attack",
+      "metadata": {
+        "publisher": "M Network",
+        "year": 1982
+      }
+    },
+    "space cavern (usa)": {
+      "game_id": "space-cavern",
+      "metadata": {
+        "publisher": "Apollo",
+        "year": 1981
+      }
+    },
+    "space invaders (usa)": {
+      "game_id": "space-invaders",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "space jockey (usa)": {
+      "game_id": "space-jockey",
+      "metadata": {
+        "publisher": "U.S. Games Corporation",
+        "year": 1982
+      }
+    },
+    "space shuttle - a journey into space (usa)": {
+      "game_id": "space-shuttle-a-journey-into-space",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1983
+      }
+    },
+    "space tunnel (usa)": {
+      "game_id": "space-tunnel-weltraum-tunnel",
+      "metadata": {
+        "publisher": "Puzzy",
+        "year": 1982
+      }
+    },
+    "space war (europe)": {
+      "game_id": "space-war-space-combat",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "space war ~ space combat (usa)": {
+      "game_id": "space-war-space-combat",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1978
+      }
+    },
+    "spacechase (usa)": {
+      "game_id": "spacechase",
+      "metadata": {
+        "publisher": "Apollo",
+        "year": 1981
+      }
+    },
+    "spacemaster x-7 (usa)": {
+      "game_id": "spacemaster-x-7",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1983
+      }
+    },
+    "spider fighter (usa)": {
+      "game_id": "spider-fighter",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1982
+      }
+    },
+    "spider maze (usa)": {
+      "game_id": "spider-maze",
+      "metadata": {
+        "publisher": "K-Tel Vision",
+        "year": 1982
+      }
+    },
+    "spider-man (europe)": {
+      "game_id": "spider-man",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1982
+      }
+    },
+    "spider-man (usa)": {
+      "game_id": "spider-man",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1982
+      }
+    },
+    "spiders (usa) (proto)": {
+      "game_id": "spiders",
+      "metadata": {
+        "publisher": "UA Limited",
+        "year": 1983
+      }
+    },
+    "spike's peak (usa)": {
+      "game_id": "spike-s-peak",
+      "metadata": {
+        "publisher": "Xonox",
+        "year": 1983
+      }
+    },
+    "spinning fireball (usa) (proto)": {
+      "game_id": "spinning-fireball-pal-unknown",
+      "metadata": {
+        "publisher": "ZiMAG",
+        "year": 1983
+      }
+    },
+    "spitfire attack (usa)": {
+      "game_id": "spitfire-attack",
+      "metadata": {
+        "publisher": "Milton Bradley Company",
+        "year": 1983
+      }
+    },
+    "springer (usa)": {
+      "game_id": "springer",
+      "metadata": {
+        "publisher": "Tigervision",
+        "year": 1982
+      }
+    },
+    "springteufel, die (germany)": {
+      "game_id": "infiltrate",
+      "metadata": {
+        "publisher": "Apollo",
+        "year": 1981
+      }
+    },
+    "sprint master (usa)": {
+      "game_id": "sprint-master",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1988
+      }
+    },
+    "spy hunter (usa)": {
+      "game_id": "spy-hunter",
+      "metadata": {
+        "year": 1984
+      }
+    },
+    "squeeze box (usa)": {
+      "game_id": "squeeze-box",
+      "metadata": {
+        "publisher": "U.S. Games Corporation",
+        "year": 1982
+      }
+    },
+    "squirrel ~ o esquilo (usa)": {
+      "game_id": "squirrel-o-esquilo",
+      "metadata": {
+        "year": 1983
+      }
+    },
+    "squoosh (usa) (proto)": {
+      "game_id": "squoosh",
+      "metadata": {
+        "publisher": "Apollo",
+        "year": 1983
+      }
+    },
+    "sssnake (usa)": {
+      "game_id": "sssnake",
+      "metadata": {
+        "publisher": "Data Age",
+        "year": 1982
+      }
+    },
+    "stampede (usa)": {
+      "game_id": "stampede",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1981
+      }
+    },
+    "star fox (usa)": {
+      "game_id": "star-fox",
+      "metadata": {
+        "publisher": "Mythicon",
+        "year": 1983
+      }
+    },
+    "star raiders (usa)": {
+      "game_id": "star-raiders",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "star ship ~ outer space (usa)": {
+      "game_id": "star-ship-outer-space",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1977
+      }
+    },
+    "star strike (usa)": {
+      "game_id": "star-strike",
+      "metadata": {
+        "publisher": "M Network",
+        "year": 1983
+      }
+    },
+    "star trek - strategic operations simulator (usa)": {
+      "game_id": "star-trek-strategic-operations-simulator",
+      "metadata": {
+        "publisher": "Sega",
+        "year": 1983
+      }
+    },
+    "star voyager (usa)": {
+      "game_id": "star-voyager",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "star voyager (world)": {
+      "game_id": "star-voyager",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "star wars - jedi arena (usa)": {
+      "game_id": "star-wars-jedi-arena",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "star wars - return of the jedi - death star battle (europe)": {
+      "game_id": "star-wars-return-of-the-jedi-death-star-battle",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "star wars - return of the jedi - death star battle (usa)": {
+      "game_id": "star-wars-return-of-the-jedi-death-star-battle",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "star wars - return of the jedi - ewok adventure (usa) (proto)": {
+      "game_id": "star-wars-return-of-the-jedi-ewok-adventure",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "star wars - the arcade game (usa)": {
+      "game_id": "star-wars-the-arcade-game",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1984
+      }
+    },
+    "star wars - the empire strikes back (europe)": {
+      "game_id": "star-wars-the-empire-strikes-back",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1982
+      }
+    },
+    "star wars - the empire strikes back (usa)": {
+      "game_id": "star-wars-the-empire-strikes-back",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1982
+      }
+    },
+    "stargate (europe)": {
+      "game_id": "stargate",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "stargate (usa)": {
+      "game_id": "stargate",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "stargunner (usa)": {
+      "game_id": "stargunner",
+      "metadata": {
+        "publisher": "Telesys",
+        "year": 1982
+      }
+    },
+    "starmaster (usa)": {
+      "game_id": "starmaster",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1982
+      }
+    },
+    "starmaster - international edition (europe)": {
+      "game_id": "starmaster",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1982
+      }
+    },
+    "stellar track (usa)": {
+      "game_id": "stellar-track",
+      "metadata": {
+        "publisher": "Sears",
+        "year": 1980
+      }
+    },
+    "stone age (usa)": {
+      "game_id": "stone-age",
+      "metadata": {
+        "publisher": "CCE",
+        "year": 1983
+      }
+    },
+    "strahlen der teufelsvogel (germany)": {
+      "game_id": "strahlen-der-teufelsvoegel",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "strategy x (usa)": {
+      "game_id": "strategy-x",
+      "metadata": {
+        "publisher": "Konami",
+        "year": 1983
+      }
+    },
+    "strawberry shortcake - musical match-ups (usa)": {
+      "game_id": "strawberry-shortcake-musical-match-ups",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "street racer - speedway ii (europe)": {
+      "game_id": "street-racer-speedway-ii",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1977
+      }
+    },
+    "street racer ~ speedway ii (usa)": {
+      "game_id": "street-racer-speedway-ii",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1977
+      }
+    },
+    "stronghold (usa)": {
+      "game_id": "stronghold",
+      "metadata": {
+        "publisher": "CommaVid",
+        "year": 1983
+      }
+    },
+    "stunt cycle (usa) (proto)": {
+      "game_id": "stunt-cycle-prototype-19800721",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "stunt man (usa)": {
+      "game_id": "stunt-man",
+      "metadata": {
+        "year": 1983
+      }
+    },
+    "sub-scan (usa)": {
+      "game_id": "sub-scan",
+      "metadata": {
+        "publisher": "Sega",
+        "year": 1982
+      }
+    },
+    "submarine commander (usa)": {
+      "game_id": "submarine-commander",
+      "metadata": {
+        "publisher": "Sears",
+        "year": 1982
+      }
+    },
+    "subterranea (usa)": {
+      "game_id": "subterranea",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1983
+      }
+    },
+    "summer games (europe)": {
+      "game_id": "summer-games",
+      "metadata": {
+        "publisher": "Epyx",
+        "year": 1987
+      }
+    },
+    "summer games (usa)": {
+      "game_id": "summer-games",
+      "metadata": {
+        "publisher": "Epyx",
+        "year": 1987
+      }
+    },
+    "super baseball (usa)": {
+      "game_id": "super-baseball",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1988
+      }
+    },
+    "super baseball (usa, europe) (atari anthology)": {
+      "game_id": "super-baseball",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1988
+      }
+    },
+    "super breakout (europe)": {
+      "game_id": "super-breakout",
+      "metadata": {
+        "publisher": "Atari"
+      }
+    },
+    "super challenge baseball (usa)": {
+      "game_id": "super-challenge-baseball-mattel",
+      "metadata": {
+        "publisher": "Mattel Electronics",
+        "year": 1978
+      }
+    },
+    "super challenge football (usa)": {
+      "game_id": "super-challenge-football-football",
+      "metadata": {
+        "publisher": "M Network",
+        "year": 1982
+      }
+    },
+    "super cobra (usa)": {
+      "game_id": "super-cobra",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1982
+      }
+    },
+    "super football (usa)": {
+      "game_id": "super-football",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1988
+      }
+    },
+    "super-ferrari (germany)": {
+      "game_id": "super-ferrari",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "superman (usa)": {
+      "game_id": "superman",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "surf's up (usa) (proto)": {
+      "game_id": "surf-s-up",
+      "metadata": {
+        "publisher": "Amiga",
+        "year": 1983
+      }
+    },
+    "surfer's paradise - but danger below! (europe)": {
+      "game_id": "surfer-s-paradise-but-danger-below",
+      "metadata": {
+        "publisher": "Video Gems",
+        "year": 1983
+      }
+    },
+    "surround (europe)": {
+      "game_id": "surround-chase",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1977
+      }
+    },
+    "surround ~ chase (usa)": {
+      "game_id": "surround-chase",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1977
+      }
+    },
+    "survival run (usa)": {
+      "game_id": "survival-run",
+      "metadata": {
+        "publisher": "Milton Bradley Company",
+        "year": 1983
+      }
+    },
+    "survival run (usa) (proto)": {
+      "game_id": "survival-run",
+      "metadata": {
+        "publisher": "Data Age",
+        "year": 1983
+      }
+    },
+    "swordfight (usa)": {
+      "game_id": "swordfight",
+      "metadata": {
+        "publisher": "M Network",
+        "year": 1983
+      }
+    },
+    "swordquest - fireworld (usa)": {
+      "game_id": "swordquest-fireworld",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "swordquest - waterworld (usa)": {
+      "game_id": "swordquest-waterworld",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "tac-scan (usa)": {
+      "game_id": "tac-scan",
+      "metadata": {
+        "publisher": "Sega",
+        "year": 1982
+      }
+    },
+    "tanks but no tanks (usa)": {
+      "game_id": "tanks-but-no-tanks",
+      "metadata": {
+        "publisher": "ZiMAG",
+        "year": 1983
+      }
+    },
+    "tanzende teller (germany)": {
+      "game_id": "teller-jonglieren",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "tapeworm (usa)": {
+      "game_id": "tapeworm",
+      "metadata": {
+        "publisher": "Spectravideo",
+        "year": 1982
+      }
+    },
+    "tapper (usa)": {
+      "game_id": "tapper",
+      "metadata": {
+        "publisher": "Sega",
+        "year": 1984
+      }
+    },
+    "tax avoiders (usa)": {
+      "game_id": "tax-avoiders",
+      "metadata": {
+        "publisher": "American Videogame",
+        "year": 1982
+      }
+    },
+    "taz (usa)": {
+      "game_id": "taz",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "telepathy (usa) (proto)": {
+      "game_id": "telepathy",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1983
+      }
+    },
+    "tempest (usa) (proto)": {
+      "game_id": "tempest-prototype-19840105",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "tennis (usa)": {
+      "game_id": "tennis-le-tennis",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1981
+      }
+    },
+    "tennis - international edition (europe)": {
+      "game_id": "tennis-le-tennis",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1981
+      }
+    },
+    "texas chainsaw massacre, the (usa)": {
+      "game_id": "the-texas-chainsaw-massacre",
+      "metadata": {
+        "publisher": "Wizard Video Games",
+        "year": 1983
+      }
+    },
+    "thunderground (usa)": {
+      "game_id": "thunderground",
+      "metadata": {
+        "publisher": "Sega",
+        "year": 1983
+      }
+    },
+    "thwocker (usa) (proto)": {
+      "game_id": "thwocker-prototype-19840409",
+      "metadata": {
+        "publisher": "Activision",
+        "year": 1984
+      }
+    },
+    "time pilot (usa)": {
+      "game_id": "time-pilot",
+      "metadata": {
+        "publisher": "Coleco",
+        "year": 1983
+      }
+    },
+    "time warp (europe)": {
+      "game_id": "time-warp",
+      "metadata": {
+        "publisher": "Funvision - Fund. International Co.",
+        "year": 1982
+      }
+    },
+    "time warp (usa)": {
+      "game_id": "time-warp",
+      "metadata": {
+        "publisher": "Funvision",
+        "year": 1982
+      }
+    },
+    "title match pro wrestling (europe)": {
+      "game_id": "title-match-pro-wrestling",
+      "metadata": {
+        "publisher": "Absolute Entertainment",
+        "year": 1987
+      }
+    },
+    "title match pro wrestling (usa)": {
+      "game_id": "title-match-pro-wrestling",
+      "metadata": {
+        "publisher": "Absolute Entertainment",
+        "year": 1987
+      }
+    },
+    "tomarc the barbarian (usa)": {
+      "game_id": "tomarc-the-barbarian",
+      "metadata": {
+        "publisher": "Xonox",
+        "year": 1983
+      }
+    },
+    "tooth protectors (usa)": {
+      "game_id": "tooth-protectors",
+      "metadata": {
+        "publisher": "DSD-Camelot",
+        "year": 1983
+      }
+    },
+    "top gun (germany)": {
+      "game_id": "top-gun-air-patrol",
+      "metadata": {
+        "publisher": "Quelle",
+        "year": 1983
+      }
+    },
+    "towering inferno (usa)": {
+      "game_id": "towering-inferno",
+      "metadata": {
+        "publisher": "U.S. Games Corporation",
+        "year": 1982
+      }
+    },
+    "track and field (usa)": {
+      "game_id": "track-and-field",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
+      }
+    },
+    "treasure below (europe)": {
+      "game_id": "treasure-below",
+      "metadata": {
+        "publisher": "Video Gems",
+        "year": 1983
+      }
+    },
+    "treasure island (europe)": {
+      "game_id": "treasure-island",
+      "metadata": {
+        "publisher": "Suntek"
+      }
+    },
+    "trick shot (europe)": {
+      "game_id": "trick-shot",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "trick shot (usa)": {
+      "game_id": "trick-shot",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1982
+      }
+    },
+    "tron - deadly discs (usa)": {
+      "game_id": "tron-deadly-discs",
+      "metadata": {
+        "publisher": "M Network",
+        "year": 1982
+      }
+    },
+    "tunnel de l'espace, le (europe)": {
+      "game_id": "space-tunnel-weltraum-tunnel",
+      "metadata": {
+        "publisher": "Puzzy",
+        "year": 1982
+      }
+    },
+    "tunnel runner (usa)": {
+      "game_id": "tunnel-runner",
+      "metadata": {
+        "publisher": "CBS Electronics",
+        "year": 1983
+      }
+    },
+    "turmoil (usa)": {
+      "game_id": "turmoil",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1982
+      }
+    },
+    "tutankham (usa)": {
+      "game_id": "tutankham",
+      "metadata": {
+        "publisher": "Parker Brothers",
+        "year": 1983
+      }
+    },
+    "universal chaos (europe)": {
+      "game_id": "universal-chaos",
+      "metadata": {
+        "publisher": "Telegames",
+        "year": 1989
+      }
+    },
+    "universal chaos (usa)": {
+      "game_id": "universal-chaos",
+      "metadata": {
+        "publisher": "Telegames",
+        "year": 1989
+      }
+    },
+    "up 'n down (usa)": {
+      "game_id": "up-n-down",
+      "metadata": {
+        "publisher": "Sega",
+        "year": 1984
+      }
+    },
+    "vanguard (usa)": {
+      "game_id": "vanguard",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "venture (europe)": {
+      "game_id": "venture",
+      "metadata": {
+        "publisher": "CBS Electronics",
+        "year": 1982
+      }
+    },
+    "venture (usa)": {
+      "game_id": "venture",
+      "metadata": {
+        "publisher": "Coleco",
+        "year": 1982
+      }
+    },
+    "video checkers ~ checkers (usa)": {
+      "game_id": "video-checkers-checkers-atari-video-checkers",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "video chess (usa)": {
+      "game_id": "video-chess",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1979
+      }
+    },
+    "video jogger (usa)": {
+      "game_id": "video-jogger",
+      "metadata": {
+        "publisher": "Exus Corporation",
+        "year": 1983
+      }
+    },
+    "video life (usa)": {
+      "game_id": "video-life",
+      "metadata": {
+        "publisher": "CommaVid",
+        "year": 1981
+      }
+    },
+    "video olympics (europe)": {
+      "game_id": "video-olympics-pong-sports",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1977
+      }
+    },
+    "video olympics ~ pong sports (usa)": {
+      "game_id": "video-olympics-pong-sports",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1977
+      }
+    },
+    "video pinball (europe)": {
+      "game_id": "video-pinball-arcade-pinball",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1981
+      }
+    },
+    "video pinball ~ arcade pinball (usa)": {
+      "game_id": "video-pinball-arcade-pinball",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1981
+      }
+    },
+    "video reflex (usa)": {
+      "game_id": "video-reflex",
+      "metadata": {
+        "publisher": "Exus Corporation",
+        "year": 1983
+      }
+    },
+    "vogel flieh (europe)": {
+      "game_id": "tuby-bird",
+      "metadata": {
+        "publisher": "Suntek, Quelle"
+      }
+    },
+    "wabbit (usa)": {
+      "game_id": "wabbit",
+      "metadata": {
+        "publisher": "Apollo",
+        "year": 1982
+      }
+    },
+    "walker ~ schussel, der polizistenschreck (europe)": {
+      "game_id": "walker",
+      "metadata": {
+        "publisher": "Suntek"
+      }
+    },
+    "wall ball (usa)": {
+      "game_id": "wall-ball",
+      "metadata": {
+        "publisher": "Avalon Hill",
+        "year": 1983
+      }
+    },
+    "wall break (europe)": {
+      "game_id": "wall-break",
+      "metadata": {
+        "publisher": "Home Vision",
+        "year": 1983
+      }
+    },
+    "wall-defender (usa)": {
+      "game_id": "wall-break",
+      "metadata": {
+        "publisher": "Bomb",
+        "year": 1983
+      }
+    },
+    "warlords (usa)": {
+      "game_id": "warlords",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1981
+      }
+    },
+    "warplock (usa)": {
+      "game_id": "warplock",
+      "metadata": {
+        "publisher": "Data Age",
+        "year": 1982
+      }
+    },
+    "wing war (europe)": {
+      "game_id": "wing-war",
+      "metadata": {
+        "publisher": "Imagic",
+        "year": 1983
+      }
+    },
+    "wings (usa) (proto)": {
+      "game_id": "wings-prototype-19831010",
+      "metadata": {
+        "publisher": "CBS Electronics",
+        "year": 1983
+      }
+    },
+    "winter games (australia)": {
+      "game_id": "winter-games",
+      "metadata": {
+        "publisher": "Epyx",
+        "year": 1987
+      }
+    },
+    "winter games (usa)": {
+      "game_id": "winter-games",
+      "metadata": {
+        "publisher": "Epyx",
+        "year": 1987
+      }
+    },
+    "wizard (usa) (proto)": {
+      "game_id": "wizard",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1980
+      }
+    },
+    "wizard of war (europe)": {
+      "game_id": "wizard-of-wor",
+      "metadata": {
+        "publisher": "CBS Electronics",
+        "year": 1982
+      }
+    },
+    "wizard of wor (usa)": {
+      "game_id": "wizard-of-wor",
+      "metadata": {
+        "publisher": "CBS Electronics",
+        "year": 1982
+      }
+    },
+    "word zapper (usa)": {
+      "game_id": "word-zapper",
+      "metadata": {
+        "publisher": "U.S. Games Corporation",
+        "year": 1982
+      }
+    },
+    "words-attack (europe) (proto)": {
+      "game_id": "words-attack",
+      "metadata": {
+        "publisher": "Tang's Electronic Co.",
+        "year": 1983
+      }
+    },
+    "world championship baseball (europe)": {
+      "game_id": "super-challenge-baseball-mattel",
+      "metadata": {
+        "publisher": "Telegames",
+        "year": 1978
+      }
+    },
+    "world end (europe)": {
+      "game_id": "world-end",
+      "metadata": {
+        "publisher": "Home Vision",
+        "year": 1983
+      }
+    },
+    "worm war i (usa)": {
+      "game_id": "worm-war-i",
+      "metadata": {
+        "publisher": "20th Century Fox Video Games",
+        "year": 1982
+      }
+    },
+    "wustenschlacht (germany)": {
+      "game_id": "pyramid-war",
+      "metadata": {
+        "publisher": "Suntek"
+      }
+    },
+    "x-man (usa)": {
+      "game_id": "x-man",
+      "metadata": {
+        "publisher": "Universal Gamex Corporation",
+        "year": 1983
+      }
+    },
+    "xenophobe (usa)": {
+      "game_id": "xenophobe",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1990
       }
     },
     "yars' revenge (europe)": {
       "game_id": "yars-revenge",
       "metadata": {
-        "publisher": "Atari"
+        "publisher": "Atari",
+        "year": 1982
       }
     },
     "yars' revenge (usa)": {
       "game_id": "yars-revenge",
       "metadata": {
-        "publisher": "Atari"
+        "publisher": "Atari",
+        "year": 1982
+      }
+    },
+    "z-tack (usa)": {
+      "game_id": "base-attack",
+      "metadata": {
+        "publisher": "Bomb",
+        "year": 1983
+      }
+    },
+    "zaxxon (usa)": {
+      "game_id": "zaxxon",
+      "metadata": {
+        "publisher": "Coleco",
+        "year": 1982
+      }
+    },
+    "zoo fun (usa)": {
+      "game_id": "zoo-fun",
+      "metadata": {
+        "publisher": "HomeVision",
+        "year": 1983
+      }
+    },
+    "zoo keeper sounds (usa) (proto)": {
+      "game_id": "zoo-keeper-sounds",
+      "metadata": {
+        "publisher": "Atari",
+        "year": 1984
       }
     }
   },
   "games": {
+    "3-d-genesis": {
+      "artwork": {},
+      "metadata": {},
+      "title": "3-D Genesis"
+    },
+    "3-d-ghost-attack": {
+      "artwork": {},
+      "metadata": {},
+      "title": "3-D Ghost Attack"
+    },
+    "3-d-tic-tac-toe": {
+      "artwork": {},
+      "metadata": {},
+      "title": "3-D Tic-Tac-Toe"
+    },
+    "3-d-zapper": {
+      "artwork": {},
+      "metadata": {},
+      "title": "3-D Zapper"
+    },
+    "32-in-1": {
+      "artwork": {},
+      "metadata": {},
+      "title": "32 in 1"
+    },
+    "a-mysterious-thief": {
+      "artwork": {},
+      "metadata": {},
+      "title": "A Mysterious Thief"
+    },
+    "acid-drop": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Acid Drop"
+    },
     "adventure": {
       "artwork": {},
       "metadata": {
@@ -82,6 +4965,81 @@
         ]
       },
       "title": "Adventure"
+    },
+    "adventures-of-tron": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Adventures of Tron"
+    },
+    "air-raid": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Air Raid"
+    },
+    "air-raiders": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Air Raiders"
+    },
+    "air-sea-battle": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Air-Sea Battle"
+    },
+    "airlock": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Airlock"
+    },
+    "alien-20th-century-fox": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Alien (20th Century Fox)"
+    },
+    "alpha-beam-with-ernie": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Alpha Beam with Ernie"
+    },
+    "amidar": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Amidar"
+    },
+    "androman-on-the-moon": {
+      "artwork": {},
+      "metadata": {},
+      "title": "AndroMan on the Moon"
+    },
+    "angeln-i": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Angeln I"
+    },
+    "aquatak": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Aquatak"
+    },
+    "armor-ambush": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Armor Ambush"
+    },
+    "artillery-duel": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Artillery Duel"
+    },
+    "assault": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Assault"
+    },
+    "asteroid-fire": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Asteroid Fire"
     },
     "asteroids": {
       "artwork": {},
@@ -92,6 +5050,251 @@
       },
       "title": "Asteroids"
     },
+    "astroblast": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Astroblast"
+    },
+    "astrowar": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Astrowar"
+    },
+    "atari-video-cube": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Atari Video Cube"
+    },
+    "atlantis-imagic": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Atlantis (Imagic)"
+    },
+    "bachelor-party": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Bachelor Party"
+    },
+    "backgammon": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Backgammon"
+    },
+    "bank-heist": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Bank Heist"
+    },
+    "barnstorming": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Barnstorming"
+    },
+    "base-attack": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Base Attack"
+    },
+    "basic-programming": {
+      "artwork": {},
+      "metadata": {},
+      "title": "BASIC Programming"
+    },
+    "basketball": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Basketball"
+    },
+    "battlezone": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Battlezone"
+    },
+    "beamrider": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Beamrider"
+    },
+    "beany-bopper-20th-century-fox": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Beany Bopper (20th Century Fox)"
+    },
+    "beat-em-and-eat-em-mystique": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Beat'Em and Eat'Em (Mystique)"
+    },
+    "berenstain-bears": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Berenstain Bears"
+    },
+    "bermuda-triangle": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Bermuda Triangle"
+    },
+    "berzerk": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Berzerk"
+    },
+    "big-bird-s-egg-catch": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Big Bird's Egg Catch"
+    },
+    "bionic-breakthrough-prototype-19840622": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Bionic Breakthrough (prototype 19840622)"
+    },
+    "blackjack-black-jack": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Blackjack - Black Jack"
+    },
+    "bloody-human-freeway": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Bloody Human Freeway"
+    },
+    "blueprint": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Blueprint"
+    },
+    "bmx-air-master-atari": {
+      "artwork": {},
+      "metadata": {},
+      "title": "BMX Air Master (Atari)"
+    },
+    "bobby-is-going-home-bobby-geht-heim": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Bobby Is Going Home - Bobby geht Heim"
+    },
+    "boing": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Boing!"
+    },
+    "bouncin-baby-bunnies": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Bouncin' Baby Bunnies"
+    },
+    "bowling": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Bowling"
+    },
+    "boxen": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Boxen"
+    },
+    "boxing-box-champion": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Boxing - Box-Champion"
+    },
+    "boxing-la-boxe": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Boxing - La Boxe"
+    },
+    "brain-games": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Brain Games"
+    },
+    "breakout-breakaway-iv": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Breakout - Breakaway IV"
+    },
+    "bridge": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Bridge"
+    },
+    "buck-rogers-planet-of-zoom": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Buck Rogers - Planet of Zoom"
+    },
+    "bugs": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Bugs"
+    },
+    "bugs-bunny-prototype-19830804": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Bugs Bunny (prototype 19830804)"
+    },
+    "bump-n-jump": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Bump 'n' Jump"
+    },
+    "bumper-bash": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Bumper Bash"
+    },
+    "burgertime": {
+      "artwork": {},
+      "metadata": {},
+      "title": "BurgerTime"
+    },
+    "burning-desire": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Burning Desire"
+    },
+    "cakewalk": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Cakewalk"
+    },
+    "california-games": {
+      "artwork": {},
+      "metadata": {},
+      "title": "California Games"
+    },
+    "canyon-bomber": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Canyon Bomber"
+    },
+    "care-bears": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Care Bears"
+    },
+    "carnival": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Carnival"
+    },
+    "casino-poker-plus": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Casino - Poker Plus"
+    },
+    "cat-trax": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Cat Trax"
+    },
+    "cathouse-blues": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Cathouse Blues"
+    },
     "centipede": {
       "artwork": {},
       "metadata": {
@@ -100,6 +5303,66 @@
         ]
       },
       "title": "Centipede"
+    },
+    "challenge-unknown": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Challenge (unknown)"
+    },
+    "championship-soccer-soccer": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Championship Soccer - Soccer"
+    },
+    "chase-the-chuckwagon": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Chase the Chuckwagon"
+    },
+    "checkers": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Checkers"
+    },
+    "china-syndrome": {
+      "artwork": {},
+      "metadata": {},
+      "title": "China Syndrome"
+    },
+    "chopper-command": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Chopper Command"
+    },
+    "chuck-norris-superkicks": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Chuck Norris Superkicks"
+    },
+    "circus-atari-circus": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Circus Atari - Circus"
+    },
+    "coco-nuts": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Coco Nuts"
+    },
+    "codebreaker-code-breaker": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Codebreaker - Code Breaker"
+    },
+    "color-bar-generator": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Color Bar Generator"
+    },
+    "colors": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Colors"
     },
     "combat": {
       "artwork": {},
@@ -110,6 +5373,991 @@
       },
       "title": "Combat"
     },
+    "combat-tank-plus": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Combat - Tank-Plus"
+    },
+    "combat-two": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Combat Two"
+    },
+    "commando": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Commando"
+    },
+    "commando-raid": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Commando Raid"
+    },
+    "computer-chess-prototype-19780707": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Computer Chess (prototype 19780707)"
+    },
+    "condor-attack": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Condor Attack"
+    },
+    "confrontation": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Confrontation"
+    },
+    "congo-bongo": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Congo Bongo"
+    },
+    "cookie-monster-munch": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Cookie Monster Munch"
+    },
+    "cosmic-ark-imagic": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Cosmic Ark (Imagic)"
+    },
+    "cosmic-commuter": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Cosmic Commuter"
+    },
+    "cosmic-creeps": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Cosmic Creeps"
+    },
+    "cosmic-swarm": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Cosmic Swarm"
+    },
+    "crack-ed-prototype-19881128": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Crack'ed (prototype 19881128)"
+    },
+    "crackpots": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Crackpots"
+    },
+    "crash-dive": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Crash Dive"
+    },
+    "crazy-climber": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Crazy Climber"
+    },
+    "cross-force": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Cross Force"
+    },
+    "crossbow": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Crossbow"
+    },
+    "cruise-missile": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Cruise Missile"
+    },
+    "crypts-of-chaos": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Crypts of Chaos"
+    },
+    "crystal-castles": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Crystal Castles"
+    },
+    "cubicolor": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Cubicolor"
+    },
+    "custer-s-revenge": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Custer's Revenge"
+    },
+    "dancing-plate-dancing-plates-tanzende-teller": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Dancing Plate - Dancing Plates - Tanzende Teller"
+    },
+    "dark-cavern": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Dark Cavern"
+    },
+    "dark-chambers": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Dark Chambers"
+    },
+    "deadly-duck": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Deadly Duck"
+    },
+    "death-trap": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Death Trap"
+    },
+    "defender": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Defender"
+    },
+    "demolition-herby": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Demolition Herby"
+    },
+    "demon-attack": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Demon Attack"
+    },
+    "demons-to-diamonds": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Demons to Diamonds"
+    },
+    "depth-charge": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Depth Charge"
+    },
+    "der-kleine-baer": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Der kleine Baer"
+    },
+    "der-moderne-ritter-mr-t": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Der moderne Ritter - Mr. T"
+    },
+    "desert-falcon": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Desert Falcon"
+    },
+    "dice-puzzle": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Dice Puzzle"
+    },
+    "die-ente-und-der-wolf": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Die Ente und der Wolf"
+    },
+    "dig-dug": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Dig Dug"
+    },
+    "dishaster": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Dishaster"
+    },
+    "dodge-em-dodger-cars": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Dodge 'Em - Dodger Cars"
+    },
+    "dolphin": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Dolphin"
+    },
+    "donald-duck-s-speedboat-prototype-19830412": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Donald Duck's Speedboat (prototype 19830412)"
+    },
+    "donkey-kong": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Donkey Kong"
+    },
+    "donkey-kong-junior": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Donkey Kong Junior"
+    },
+    "double-dragon": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Double Dragon"
+    },
+    "double-dunk": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Double Dunk"
+    },
+    "dragon-defender-pal-ariola": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Dragon Defender (PAL) (Ariola)"
+    },
+    "dragonfire": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Dragonfire"
+    },
+    "dragster": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Dragster"
+    },
+    "dukes-of-hazzard": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Dukes of Hazzard"
+    },
+    "dumbo-s-flying-circus-prototype-19850505": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Dumbo's Flying Circus (prototype 19850505)"
+    },
+    "dune-prototype-19840710": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Dune (prototype 19840710)"
+    },
+    "e-t-the-extra-terrestrial": {
+      "artwork": {},
+      "metadata": {},
+      "title": "E.T. - The Extra-Terrestrial"
+    },
+    "eggomania": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Eggomania"
+    },
+    "elevator-action": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Elevator Action"
+    },
+    "elf-adventure-prototype-19830525": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Elf Adventure (prototype 19830525)"
+    },
+    "eli-s-ladder": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Eli's Ladder"
+    },
+    "elk-attack": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Elk Attack"
+    },
+    "encounter-at-l-5": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Encounter at L-5"
+    },
+    "enduro": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Enduro"
+    },
+    "entombed": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Entombed"
+    },
+    "espial": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Espial"
+    },
+    "exocet": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Exocet"
+    },
+    "f-14-tomcat": {
+      "artwork": {},
+      "metadata": {},
+      "title": "F-14 Tomcat"
+    },
+    "fantastic-voyage": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Fantastic Voyage"
+    },
+    "fast-eddie": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Fast Eddie"
+    },
+    "fast-food": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Fast Food"
+    },
+    "fatal-run": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Fatal Run"
+    },
+    "fathom": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Fathom"
+    },
+    "feuerwehr-im-einsatz": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Feuerwehr im Einsatz"
+    },
+    "final-approach": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Final Approach"
+    },
+    "fire-birds": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Fire Birds"
+    },
+    "fire-fighter": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Fire Fighter"
+    },
+    "fire-fly": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Fire Fly"
+    },
+    "fishing-derby": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Fishing Derby"
+    },
+    "flag-capture-capture": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Flag Capture - Capture"
+    },
+    "football": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Football"
+    },
+    "forest": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Forest"
+    },
+    "fox-goat": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Fox & Goat"
+    },
+    "frankenstein-s-monster": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Frankenstein's Monster"
+    },
+    "freeway": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Freeway"
+    },
+    "frog-pond-prototype-19820827": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Frog Pond (prototype 19820827)"
+    },
+    "frogger": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Frogger"
+    },
+    "frogger-ii-threeedeep": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Frogger II - Threeedeep!"
+    },
+    "frogs-and-flies-frogs-n-flies": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Frogs and Flies - Frogs 'n' Flies"
+    },
+    "front-line": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Front Line"
+    },
+    "frostbite": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Frostbite"
+    },
+    "fun-with-numbers": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Fun with Numbers"
+    },
+    "funky-fish": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Funky Fish"
+    },
+    "fussball": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Fussball"
+    },
+    "g-i-joe-cobra-strike": {
+      "artwork": {},
+      "metadata": {},
+      "title": "G.I. Joe - Cobra Strike"
+    },
+    "galaxian": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Galaxian"
+    },
+    "gamma-attack": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Gamma-Attack"
+    },
+    "gangster-alley": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Gangster Alley"
+    },
+    "garfield-prototype-19840621": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Garfield (prototype 19840621)"
+    },
+    "gas-hog": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Gas Hog"
+    },
+    "gauntlet": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Gauntlet"
+    },
+    "ghost-manor": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Ghost Manor"
+    },
+    "ghostbusters": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Ghostbusters"
+    },
+    "ghostbusters-ii": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Ghostbusters II"
+    },
+    "gigolo": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Gigolo"
+    },
+    "glacier-patrol": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Glacier Patrol"
+    },
+    "glib-video-word-game": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Glib - Video Word Game"
+    },
+    "go-go-home-monster": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Go Go Home Monster"
+    },
+    "golf": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Golf"
+    },
+    "good-luck-charlie-brown": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Good Luck, Charlie Brown"
+    },
+    "gopher": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Gopher"
+    },
+    "gorf": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Gorf"
+    },
+    "grand-prix": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Grand Prix"
+    },
+    "gravitar": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Gravitar"
+    },
+    "great-escape": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Great Escape"
+    },
+    "gremlins": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Gremlins"
+    },
+    "grover-s-music-maker-prototype-19830118": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Grover's Music Maker (prototype 19830118)"
+    },
+    "guardian": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Guardian"
+    },
+    "gyruss": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Gyruss"
+    },
+    "h-e-r-o": {
+      "artwork": {},
+      "metadata": {},
+      "title": "H.E.R.O."
+    },
+    "halloween": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Halloween"
+    },
+    "hangman-spelling": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Hangman - Spelling"
+    },
+    "hard-head-ntsc-prototype": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Hard-Head (NTSC, prototype)"
+    },
+    "harem": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Harem"
+    },
+    "haunted-house": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Haunted House"
+    },
+    "hobo": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Hobo"
+    },
+    "hole-hunter": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Hole Hunter"
+    },
+    "holey-moley-prototype-19840229": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Holey Moley (prototype 19840229)"
+    },
+    "home-run-baseball": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Home Run - Baseball"
+    },
+    "human-cannonball-cannon-man": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Human Cannonball - Cannon Man"
+    },
+    "hunt-score-memory-match": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Hunt & Score - Memory Match"
+    },
+    "i-q-memory-teaser": {
+      "artwork": {},
+      "metadata": {},
+      "title": "I.Q. Memory Teaser"
+    },
+    "i-want-my-mommy": {
+      "artwork": {},
+      "metadata": {},
+      "title": "I Want My Mommy"
+    },
+    "ice-hockey-le-hockey-sur-glace": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Ice Hockey - Le Hockey Sur Glace"
+    },
+    "ikari-warriors": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Ikari Warriors"
+    },
+    "immies-aggies": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Immies & Aggies"
+    },
+    "indy-500-race": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Indy 500 - Race"
+    },
+    "infiltrate": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Infiltrate"
+    },
+    "international-soccer": {
+      "artwork": {},
+      "metadata": {},
+      "title": "International Soccer"
+    },
+    "ixion": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Ixion"
+    },
+    "james-bond-007": {
+      "artwork": {},
+      "metadata": {},
+      "title": "James Bond 007"
+    },
+    "jawbreaker": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Jawbreaker"
+    },
+    "journey-escape": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Journey Escape"
+    },
+    "joust": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Joust"
+    },
+    "jr-pac-man": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Jr. Pac-Man"
+    },
+    "jungle-fever": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Jungle Fever"
+    },
+    "jungle-hunt": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Jungle Hunt"
+    },
+    "kabobber-prototype-19830725": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Kabobber (prototype 19830725)"
+    },
+    "kaboom": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Kaboom!"
+    },
+    "kamikaze-saucers": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Kamikaze Saucers"
+    },
+    "kangaroo": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Kangaroo"
+    },
+    "karate": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Karate"
+    },
+    "keystone-kapers": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Keystone Kapers"
+    },
+    "king-kong": {
+      "artwork": {},
+      "metadata": {},
+      "title": "King Kong"
+    },
+    "klax": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Klax"
+    },
+    "knight-on-the-town": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Knight on the Town"
+    },
+    "kool-aid-man": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Kool-Aid Man"
+    },
+    "krull": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Krull"
+    },
+    "kung-fu-master": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Kung-Fu Master"
+    },
+    "kung-fu-superkicks-pursuit-of-the-ninja": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Kung Fu Superkicks - Pursuit of the Ninja"
+    },
+    "kyphus": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Kyphus"
+    },
+    "labyrinth": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Labyrinth"
+    },
+    "lady-in-wading": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Lady in Wading"
+    },
+    "laser-blast": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Laser Blast"
+    },
+    "laser-gates": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Laser Gates"
+    },
+    "lasercade": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Lasercade"
+    },
+    "lilly-adventure": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Lilly Adventure"
+    },
+    "lochjaw": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Lochjaw"
+    },
+    "lock-n-chase": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Lock 'n' Chase"
+    },
+    "london-blitz": {
+      "artwork": {},
+      "metadata": {},
+      "title": "London Blitz"
+    },
+    "looping": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Looping"
+    },
+    "lost-luggage": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Lost Luggage"
+    },
+    "m-a-d": {
+      "artwork": {},
+      "metadata": {},
+      "title": "M.A.D."
+    },
+    "m-a-s-h": {
+      "artwork": {},
+      "metadata": {},
+      "title": "M*A*S*H"
+    },
+    "magicard": {
+      "artwork": {},
+      "metadata": {},
+      "title": "MagiCard"
+    },
+    "malagai": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Malagai"
+    },
+    "mangia": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Mangia'"
+    },
+    "marauder": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Marauder"
+    },
+    "marine-wars": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Marine Wars"
+    },
+    "marineflieger-river-raid-ii": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Marineflieger - River Raid II"
+    },
+    "mario-bros": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Mario Bros."
+    },
+    "master-builder": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Master Builder"
+    },
+    "masters-of-the-universe-the-power-of-he-man": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Masters of the Universe - The Power of He-Man"
+    },
+    "math-gran-prix": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Math Gran Prix"
+    },
+    "maze-craze-a-game-of-cops-n-robbers-maze-mania-a-game-of-cops-n-robbers": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Maze Craze - A Game of Cops 'n Robbers - Maze Mania - A Game of Cops 'n Robbers"
+    },
+    "mcdonald-s-golden-arches-adventure-prototype-19830606": {
+      "artwork": {},
+      "metadata": {},
+      "title": "McDonald's - Golden Arches Adventure (prototype 19830606)"
+    },
+    "mega-force": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Mega Force"
+    },
+    "megaboy": {
+      "artwork": {},
+      "metadata": {},
+      "title": "MegaBoy"
+    },
+    "megamania-a-space-nightmare": {
+      "artwork": {},
+      "metadata": {},
+      "title": "MegaMania - A Space Nightmare"
+    },
+    "mein-weg-my-way": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Mein Weg - My Way"
+    },
+    "meltdown": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Meltdown"
+    },
+    "midnight-magic": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Midnight Magic"
+    },
+    "millipede": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Millipede"
+    },
+    "mind-maze-prototype-19841010": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Mind Maze (prototype 19841010)"
+    },
+    "miner-2049er-starring-bounty-bob": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Miner 2049er - Starring Bounty Bob"
+    },
+    "miner-2049er-volume-ii": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Miner 2049er Volume II"
+    },
+    "mines-of-minos": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Mines of Minos"
+    },
+    "miniature-golf-arcade-golf": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Miniature Golf - Arcade Golf"
+    },
+    "miss-piggy-s-wedding-prototype-19830624": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Miss Piggy's Wedding (prototype 19830624)"
+    },
     "missile-command": {
       "artwork": {},
       "metadata": {
@@ -118,6 +6366,251 @@
         ]
       },
       "title": "Missile Command"
+    },
+    "mission-3-000-a-d-mission-3000": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Mission 3,000 A.D. - Mission 3000"
+    },
+    "mission-survive": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Mission Survive"
+    },
+    "mogul-maniac": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Mogul Maniac"
+    },
+    "monster-cise": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Monster Cise"
+    },
+    "montezuma-s-revenge-featuring-panama-joe": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Montezuma's Revenge - Featuring Panama Joe"
+    },
+    "moon-patrol": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Moon Patrol"
+    },
+    "moonsweeper": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Moonsweeper"
+    },
+    "motocross-motorcross-motocross": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Motocross - Motorcross - Motocross"
+    },
+    "motocross-racer": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Motocross Racer"
+    },
+    "motorodeo": {
+      "artwork": {},
+      "metadata": {},
+      "title": "MotoRodeo"
+    },
+    "mountain-king": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Mountain King"
+    },
+    "mountain-man": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Mountain Man"
+    },
+    "mouse-trap": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Mouse Trap"
+    },
+    "mr-do": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Mr. Do!"
+    },
+    "mr-postman-digitel": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Mr. Postman (Digitel)"
+    },
+    "ms-pac-man": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Ms. Pac-Man"
+    },
+    "my-golf": {
+      "artwork": {},
+      "metadata": {},
+      "title": "My Golf"
+    },
+    "name-this-game": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Name This Game"
+    },
+    "night-driver": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Night Driver"
+    },
+    "nightmare": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Nightmare"
+    },
+    "no-escape": {
+      "artwork": {},
+      "metadata": {},
+      "title": "No Escape!"
+    },
+    "nuts": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Nuts"
+    },
+    "obelix": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Obelix"
+    },
+    "off-the-wall": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Off the Wall"
+    },
+    "off-your-rocker": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Off Your Rocker"
+    },
+    "oink": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Oink!"
+    },
+    "omega-race": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Omega Race"
+    },
+    "open-sesame": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Open, Sesame!"
+    },
+    "oscar-s-trash-race": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Oscar's Trash Race"
+    },
+    "othello": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Othello"
+    },
+    "out-of-control": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Out of Control"
+    },
+    "outlaw-gunslinger": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Outlaw - Gunslinger"
+    },
+    "pac-kong-pal-goliath": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pac Kong (PAL) (Goliath)"
+    },
+    "pac-man": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pac-Man"
+    },
+    "panda-chase": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Panda Chase"
+    },
+    "parachute": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Parachute"
+    },
+    "peek-a-boo": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Peek-A-Boo"
+    },
+    "pengo": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pengo"
+    },
+    "pete-rose-baseball": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pete Rose Baseball"
+    },
+    "peter-penguin": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Peter Penguin"
+    },
+    "phantom-tank-phantom-panzer": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Phantom Tank - Phantom-Panzer"
+    },
+    "phantom-ufo": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Phantom UFO"
+    },
+    "pharaoh-s-curse": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pharaoh's Curse"
+    },
+    "phoenix": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Phoenix"
+    },
+    "pick-n-pile": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pick 'n' Pile"
+    },
+    "pick-up": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pick Up"
+    },
+    "picnic": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Picnic"
+    },
+    "piece-o-cake": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Piece o' Cake"
+    },
+    "pigs-in-space-starring-miss-piggy": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pigs in Space - Starring Miss Piggy"
     },
     "pitfall": {
       "artwork": {},
@@ -128,6 +6621,1156 @@
       },
       "title": "Pitfall!"
     },
+    "pitfall-ii-lost-caverns": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pitfall II - Lost Caverns"
+    },
+    "pizza-chef": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pizza Chef"
+    },
+    "planet-of-the-apes": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Planet of the Apes"
+    },
+    "planet-patrol": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Planet Patrol"
+    },
+    "plaque-attack": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Plaque Attack"
+    },
+    "pleiades": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pleiades"
+    },
+    "polaris": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Polaris"
+    },
+    "polo": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Polo"
+    },
+    "pompeii": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pompeii"
+    },
+    "pooyan": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pooyan"
+    },
+    "popeye": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Popeye"
+    },
+    "porky-s": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Porky's"
+    },
+    "pressure-cooker": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pressure Cooker"
+    },
+    "private-eye": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Private Eye"
+    },
+    "pygmy": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pygmy"
+    },
+    "pyramid-war": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Pyramid War"
+    },
+    "q-bert": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Q*bert"
+    },
+    "q-bert-s-qubes": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Q*bert's Qubes"
+    },
+    "quadrun": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Quadrun"
+    },
+    "quest-for-quintana-roo": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Quest for Quintana Roo"
+    },
+    "quick-step": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Quick Step!"
+    },
+    "r2d-tank": {
+      "artwork": {},
+      "metadata": {},
+      "title": "R2D Tank"
+    },
+    "racing-car": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Racing Car"
+    },
+    "racquetball": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Racquetball"
+    },
+    "radar-lock": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Radar Lock"
+    },
+    "raft-rider": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Raft Rider"
+    },
+    "raiders-of-the-lost-ark": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Raiders of the Lost Ark"
+    },
+    "ram-it": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Ram It"
+    },
+    "rampage": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Rampage!"
+    },
+    "reactor": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Reactor"
+    },
+    "realsports-baseball": {
+      "artwork": {},
+      "metadata": {},
+      "title": "RealSports Baseball"
+    },
+    "realsports-basketball": {
+      "artwork": {},
+      "metadata": {},
+      "title": "RealSports Basketball"
+    },
+    "realsports-boxing": {
+      "artwork": {},
+      "metadata": {},
+      "title": "RealSports Boxing"
+    },
+    "realsports-football": {
+      "artwork": {},
+      "metadata": {},
+      "title": "RealSports Football"
+    },
+    "realsports-soccer-football-realsports-soccer": {
+      "artwork": {},
+      "metadata": {},
+      "title": "RealSports Soccer - Football - RealSports Soccer"
+    },
+    "realsports-tennis": {
+      "artwork": {},
+      "metadata": {},
+      "title": "RealSports Tennis"
+    },
+    "realsports-volleyball": {
+      "artwork": {},
+      "metadata": {},
+      "title": "RealSports Volleyball"
+    },
+    "rescue-terra-i": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Rescue Terra I"
+    },
+    "revenge-of-the-beefsteak-tomatoes": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Revenge of the Beefsteak Tomatoes"
+    },
+    "riddle-of-the-sphinx": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Riddle of the Sphinx"
+    },
+    "river-patrol": {
+      "artwork": {},
+      "metadata": {},
+      "title": "River Patrol"
+    },
+    "river-raid": {
+      "artwork": {},
+      "metadata": {},
+      "title": "River Raid"
+    },
+    "river-raid-ii": {
+      "artwork": {},
+      "metadata": {},
+      "title": "River Raid II"
+    },
+    "road-runner": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Road Runner"
+    },
+    "robin-hood": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Robin Hood"
+    },
+    "robot-tank": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Robot Tank"
+    },
+    "roc-n-rope": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Roc 'n Rope"
+    },
+    "rocky-bullwinkle-prototype-19830420": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Rocky & Bullwinkle (prototype 19830420)"
+    },
+    "room-of-doom": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Room of Doom"
+    },
+    "rubik-s-cube": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Rubik's Cube"
+    },
+    "rubik-s-cube-3-d": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Rubik's Cube 3-D"
+    },
+    "rush-hour": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Rush Hour"
+    },
+    "save-mary-prototype-19891121": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Save Mary! (prototype 19891121)"
+    },
+    "save-our-ship": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Save Our Ship"
+    },
+    "save-the-whales": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Save the Whales"
+    },
+    "sea-battle": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sea Battle"
+    },
+    "sea-hunt-cce": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sea Hunt (CCE)"
+    },
+    "seahawk": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Seahawk"
+    },
+    "seamonster-monstre-des-mers": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Seamonster - Monstre des Mers"
+    },
+    "seaquest": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Seaquest"
+    },
+    "secret-agent": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Secret Agent"
+    },
+    "secret-quest": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Secret Quest"
+    },
+    "see-saw": {
+      "artwork": {},
+      "metadata": {},
+      "title": "See Saw"
+    },
+    "sentinel": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sentinel"
+    },
+    "shootin-gallery": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Shootin' Gallery"
+    },
+    "shooting-arcade-prototype-19890919": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Shooting Arcade (prototype 19890919)"
+    },
+    "shuttle-orbiter": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Shuttle Orbiter"
+    },
+    "sinistar-prototype-19840213": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sinistar (prototype 19840213)"
+    },
+    "sir-lancelot": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sir Lancelot"
+    },
+    "skate-boardin": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Skate Boardin'"
+    },
+    "skeet-shoot": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Skeet Shoot"
+    },
+    "ski-hunt": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Ski Hunt"
+    },
+    "ski-run": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Ski Run"
+    },
+    "skiing-le-ski": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Skiing - Le Ski"
+    },
+    "sky-alien": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sky Alien"
+    },
+    "sky-diver-dare-diver": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sky Diver - Dare Diver"
+    },
+    "sky-jinks": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sky Jinks"
+    },
+    "sky-patrol": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sky Patrol"
+    },
+    "sky-skipper": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sky Skipper"
+    },
+    "slot-machine-slots": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Slot Machine - Slots"
+    },
+    "slot-racers-maze": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Slot Racers - Maze"
+    },
+    "smurf-rescue-in-gargamel-s-castle": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Smurf - Rescue in Gargamel's Castle"
+    },
+    "smurfs-save-the-day": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Smurfs Save the Day"
+    },
+    "snail-against-squirrel-schnecke-gegen-eichhoernchen": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Snail Against Squirrel - Schnecke gegen Eichhoernchen"
+    },
+    "sneak-n-peek": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sneak 'n Peek"
+    },
+    "snoopy-and-the-red-baron": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Snoopy and the Red Baron"
+    },
+    "snow-white-and-the-seven-dwarfs-prototype-19830209": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Snow White and the Seven Dwarfs (prototype 19830209)"
+    },
+    "solar-fox": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Solar Fox"
+    },
+    "solar-storm": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Solar Storm"
+    },
+    "solaris": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Solaris"
+    },
+    "sorcerer": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sorcerer"
+    },
+    "sorcerer-s-apprentice": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sorcerer's Apprentice"
+    },
+    "space-adventure": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Space Adventure"
+    },
+    "space-attack": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Space Attack"
+    },
+    "space-cavern": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Space Cavern"
+    },
+    "space-invaders": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Space Invaders"
+    },
+    "space-jockey": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Space Jockey"
+    },
+    "space-shuttle-a-journey-into-space": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Space Shuttle - A Journey Into Space"
+    },
+    "space-tunnel-weltraum-tunnel": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Space Tunnel - Weltraum-Tunnel"
+    },
+    "space-war-space-combat": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Space War - Space Combat"
+    },
+    "spacechase": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Spacechase"
+    },
+    "spacemaster-x-7": {
+      "artwork": {},
+      "metadata": {},
+      "title": "SpaceMaster X-7"
+    },
+    "spider-fighter": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Spider Fighter"
+    },
+    "spider-man": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Spider-Man"
+    },
+    "spider-maze": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Spider Maze"
+    },
+    "spiders": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Spiders"
+    },
+    "spike-s-peak": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Spike's Peak"
+    },
+    "spinning-fireball-pal-unknown": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Spinning Fireball (PAL) (unknown)"
+    },
+    "spitfire-attack": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Spitfire Attack"
+    },
+    "springer": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Springer"
+    },
+    "sprint-master": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sprint Master"
+    },
+    "spy-hunter": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Spy Hunter"
+    },
+    "squeeze-box": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Squeeze Box"
+    },
+    "squirrel-o-esquilo": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Squirrel - O Esquilo"
+    },
+    "squoosh": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Squoosh"
+    },
+    "sssnake": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sssnake"
+    },
+    "stampede": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Stampede"
+    },
+    "star-fox": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Star Fox"
+    },
+    "star-raiders": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Star Raiders"
+    },
+    "star-ship-outer-space": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Star Ship - Outer Space"
+    },
+    "star-strike": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Star Strike"
+    },
+    "star-trek-strategic-operations-simulator": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Star Trek - Strategic Operations Simulator"
+    },
+    "star-voyager": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Star Voyager"
+    },
+    "star-wars-jedi-arena": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Star Wars - Jedi Arena"
+    },
+    "star-wars-return-of-the-jedi-death-star-battle": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Star Wars - Return of the Jedi - Death Star Battle"
+    },
+    "star-wars-return-of-the-jedi-ewok-adventure": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Star Wars - Return of the Jedi - Ewok Adventure"
+    },
+    "star-wars-the-arcade-game": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Star Wars - The Arcade Game"
+    },
+    "star-wars-the-empire-strikes-back": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Star Wars - The Empire Strikes Back"
+    },
+    "stargate": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Stargate"
+    },
+    "stargunner": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Stargunner"
+    },
+    "starmaster": {
+      "artwork": {},
+      "metadata": {},
+      "title": "StarMaster"
+    },
+    "stellar-track": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Stellar Track"
+    },
+    "stone-age": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Stone Age"
+    },
+    "strahlen-der-teufelsvoegel": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Strahlen der Teufelsvoegel"
+    },
+    "strategy-x": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Strategy X"
+    },
+    "strawberry-shortcake-musical-match-ups": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Strawberry Shortcake - Musical Match-Ups"
+    },
+    "street-racer-speedway-ii": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Street Racer - Speedway II"
+    },
+    "stronghold": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Stronghold"
+    },
+    "stunt-cycle-prototype-19800721": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Stunt Cycle (prototype 19800721)"
+    },
+    "stunt-man": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Stunt Man"
+    },
+    "sub-scan": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Sub-Scan"
+    },
+    "submarine-commander": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Submarine Commander"
+    },
+    "subterranea": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Subterranea"
+    },
+    "summer-games": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Summer Games"
+    },
+    "super-baseball": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Super Baseball"
+    },
+    "super-breakout": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Super Breakout"
+    },
+    "super-challenge-baseball-mattel": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Super Challenge Baseball (Mattel)"
+    },
+    "super-challenge-football-football": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Super Challenge Football - Football"
+    },
+    "super-cobra": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Super Cobra"
+    },
+    "super-ferrari": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Super Ferrari"
+    },
+    "super-football": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Super Football"
+    },
+    "superman": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Superman"
+    },
+    "surf-s-up": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Surf's Up"
+    },
+    "surfer-s-paradise-but-danger-below": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Surfer's Paradise - But Danger Below!"
+    },
+    "surround-chase": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Surround - Chase"
+    },
+    "survival-run": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Survival Run"
+    },
+    "swordfight": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Swordfight"
+    },
+    "swordquest-fireworld": {
+      "artwork": {},
+      "metadata": {},
+      "title": "SwordQuest - FireWorld"
+    },
+    "swordquest-waterworld": {
+      "artwork": {},
+      "metadata": {},
+      "title": "SwordQuest - WaterWorld"
+    },
+    "tac-scan": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Tac-Scan"
+    },
+    "tanks-but-no-tanks": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Tanks But No Tanks"
+    },
+    "tapeworm": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Tapeworm"
+    },
+    "tapper": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Tapper"
+    },
+    "tax-avoiders": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Tax Avoiders"
+    },
+    "taz": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Taz"
+    },
+    "telepathy": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Telepathy"
+    },
+    "teller-jonglieren": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Teller-Jonglieren!"
+    },
+    "tempest-prototype-19840105": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Tempest (prototype 19840105)"
+    },
+    "tennis-le-tennis": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Tennis - Le Tennis"
+    },
+    "the-activision-decathlon": {
+      "artwork": {},
+      "metadata": {},
+      "title": "The Activision Decathlon"
+    },
+    "the-alligator-people": {
+      "artwork": {},
+      "metadata": {},
+      "title": "The Alligator People"
+    },
+    "the-challenge-of-nexar": {
+      "artwork": {},
+      "metadata": {},
+      "title": "The Challenge of.... Nexar"
+    },
+    "the-earth-dies-screaming": {
+      "artwork": {},
+      "metadata": {},
+      "title": "The Earth Dies Screaming"
+    },
+    "the-entity": {
+      "artwork": {},
+      "metadata": {},
+      "title": "The Entity"
+    },
+    "the-lord-of-the-rings-journey-to-rivendell": {
+      "artwork": {},
+      "metadata": {},
+      "title": "The Lord of the Rings - Journey to Rivendell"
+    },
+    "the-music-machine": {
+      "artwork": {},
+      "metadata": {},
+      "title": "The Music Machine"
+    },
+    "the-texas-chainsaw-massacre": {
+      "artwork": {},
+      "metadata": {},
+      "title": "The Texas Chainsaw Massacre"
+    },
+    "thunderground": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Thunderground"
+    },
+    "thwocker-prototype-19840409": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Thwocker (prototype 19840409)"
+    },
+    "time-pilot": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Time Pilot"
+    },
+    "time-warp": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Time Warp"
+    },
+    "title-match-pro-wrestling": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Title Match Pro Wrestling"
+    },
+    "tom-boy-unknown": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Tom Boy (unknown)"
+    },
+    "tomarc-the-barbarian": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Tomarc the Barbarian"
+    },
+    "tomcat-the-f-14-fighter-simulator": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Tomcat - The F-14 Fighter Simulator"
+    },
+    "tooth-protectors": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Tooth Protectors"
+    },
+    "top-gun-air-patrol": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Top Gun - Air Patrol"
+    },
+    "towering-inferno": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Towering Inferno"
+    },
+    "track-and-field": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Track and Field"
+    },
+    "treasure-below": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Treasure Below"
+    },
+    "treasure-island": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Treasure Island"
+    },
+    "trick-shot": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Trick Shot"
+    },
+    "tron-deadly-discs": {
+      "artwork": {},
+      "metadata": {},
+      "title": "TRON - Deadly Discs"
+    },
+    "tuby-bird": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Tuby Bird"
+    },
+    "tunnel-runner": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Tunnel Runner"
+    },
+    "turmoil": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Turmoil"
+    },
+    "tutankham": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Tutankham"
+    },
+    "ufo-patrol": {
+      "artwork": {},
+      "metadata": {},
+      "title": "UFO Patrol"
+    },
+    "universal-chaos": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Universal Chaos"
+    },
+    "unknown-activision-game-1-prototype-19821022": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Unknown Activision Game #1 (prototype 19821022)"
+    },
+    "unknown-universal-game": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Unknown Universal Game"
+    },
+    "up-n-down": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Up 'n Down"
+    },
+    "vanguard": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Vanguard"
+    },
+    "venture": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Venture"
+    },
+    "video-checkers-checkers-atari-video-checkers": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Video Checkers - Checkers - Atari Video Checkers"
+    },
+    "video-chess": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Video Chess"
+    },
+    "video-jogger": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Video Jogger"
+    },
+    "video-life": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Video Life"
+    },
+    "video-olympics-pong-sports": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Video Olympics - Pong Sports"
+    },
+    "video-pinball-arcade-pinball": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Video Pinball - Arcade Pinball"
+    },
+    "video-reflex": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Video Reflex"
+    },
+    "vom-himmel-durch-die-hoelle": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Vom Himmel durch die Hoelle"
+    },
+    "wabbit": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Wabbit"
+    },
+    "walker": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Walker"
+    },
+    "wall-ball": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Wall Ball"
+    },
+    "wall-break": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Wall Break"
+    },
+    "warlords": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Warlords"
+    },
+    "warplock": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Warplock"
+    },
+    "weltraumtunnel": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Weltraumtunnel"
+    },
+    "wing-war": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Wing War"
+    },
+    "wings-prototype-19831010": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Wings (prototype 19831010)"
+    },
+    "winter-games": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Winter Games"
+    },
+    "wizard": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Wizard"
+    },
+    "wizard-of-wor": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Wizard of Wor"
+    },
+    "word-zapper": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Word Zapper"
+    },
+    "words-attack": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Words-Attack"
+    },
+    "world-end": {
+      "artwork": {},
+      "metadata": {},
+      "title": "World End"
+    },
+    "worm-war-i": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Worm War I"
+    },
+    "x-man": {
+      "artwork": {},
+      "metadata": {},
+      "title": "X-Man"
+    },
+    "xenophobe": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Xenophobe"
+    },
     "yars-revenge": {
       "artwork": {},
       "metadata": {
@@ -136,6 +7779,21 @@
         ]
       },
       "title": "Yars' Revenge"
+    },
+    "zaxxon": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Zaxxon"
+    },
+    "zoo-fun": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Zoo Fun"
+    },
+    "zoo-keeper-sounds": {
+      "artwork": {},
+      "metadata": {},
+      "title": "Zoo Keeper Sounds"
     }
   },
   "system": "atari2600"
