@@ -4934,7 +4934,11 @@
     },
     "3-d-tic-tac-toe": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Strategy"
+        ]
+      },
       "title": "3-D Tic-Tac-Toe"
     },
     "3-d-zapper": {
@@ -4954,7 +4958,11 @@
     },
     "acid-drop": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Puzzle"
+        ]
+      },
       "title": "Acid Drop"
     },
     "adventure": {
@@ -4968,27 +4976,47 @@
     },
     "adventures-of-tron": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Adventures of Tron"
     },
     "air-raid": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Air Raid"
     },
     "air-raiders": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Air Raiders"
     },
     "air-sea-battle": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Air-Sea Battle"
     },
     "airlock": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Airlock"
     },
     "alien-20th-century-fox": {
@@ -4998,12 +5026,20 @@
     },
     "alpha-beam-with-ernie": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Educational"
+        ]
+      },
       "title": "Alpha Beam with Ernie"
     },
     "amidar": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Amidar"
     },
     "androman-on-the-moon": {
@@ -5023,17 +5059,29 @@
     },
     "armor-ambush": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Armor Ambush"
     },
     "artillery-duel": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Strategy"
+        ]
+      },
       "title": "Artillery Duel"
     },
     "assault": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Assault"
     },
     "asteroid-fire": {
@@ -5077,17 +5125,29 @@
     },
     "backgammon": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Strategy"
+        ]
+      },
       "title": "Backgammon"
     },
     "bank-heist": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Bank Heist"
     },
     "barnstorming": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Barnstorming"
     },
     "base-attack": {
@@ -5102,17 +5162,29 @@
     },
     "basketball": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "Basketball"
     },
     "battlezone": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Simulation"
+        ]
+      },
       "title": "Battlezone"
     },
     "beamrider": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Beamrider"
     },
     "beany-bopper-20th-century-fox": {
@@ -5137,7 +5209,12 @@
     },
     "berzerk": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze",
+          "Shooter"
+        ]
+      },
       "title": "Berzerk"
     },
     "big-bird-s-egg-catch": {
@@ -5187,7 +5264,11 @@
     },
     "bowling": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "Bowling"
     },
     "boxen": {
@@ -5207,7 +5288,11 @@
     },
     "brain-games": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Puzzle"
+        ]
+      },
       "title": "Brain Games"
     },
     "breakout-breakaway-iv": {
@@ -5222,7 +5307,11 @@
     },
     "buck-rogers-planet-of-zoom": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Buck Rogers - Planet of Zoom"
     },
     "bugs": {
@@ -5237,7 +5326,11 @@
     },
     "bump-n-jump": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Racing"
+        ]
+      },
       "title": "Bump 'n' Jump"
     },
     "bumper-bash": {
@@ -5247,7 +5340,12 @@
     },
     "burgertime": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform",
+          "Puzzle"
+        ]
+      },
       "title": "BurgerTime"
     },
     "burning-desire": {
@@ -5262,12 +5360,20 @@
     },
     "california-games": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "California Games"
     },
     "canyon-bomber": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Arcade"
+        ]
+      },
       "title": "Canyon Bomber"
     },
     "care-bears": {
@@ -5277,7 +5383,11 @@
     },
     "carnival": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Carnival"
     },
     "casino-poker-plus": {
@@ -5292,7 +5402,11 @@
     },
     "cathouse-blues": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Cathouse Blues"
     },
     "centipede": {
@@ -5326,17 +5440,29 @@
     },
     "china-syndrome": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "China Syndrome"
     },
     "chopper-command": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Chopper Command"
     },
     "chuck-norris-superkicks": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Chuck Norris Superkicks"
     },
     "circus-atari-circus": {
@@ -5385,12 +5511,20 @@
     },
     "commando": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Commando"
     },
     "commando-raid": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Commando Raid"
     },
     "computer-chess-prototype-19780707": {
@@ -5400,7 +5534,11 @@
     },
     "condor-attack": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Condor Attack"
     },
     "confrontation": {
@@ -5410,7 +5548,11 @@
     },
     "congo-bongo": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "Congo Bongo"
     },
     "cookie-monster-munch": {
@@ -5430,12 +5572,20 @@
     },
     "cosmic-creeps": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Cosmic Creeps"
     },
     "cosmic-swarm": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Cosmic Swarm"
     },
     "crack-ed-prototype-19881128": {
@@ -5445,7 +5595,11 @@
     },
     "crackpots": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Crackpots"
     },
     "crash-dive": {
@@ -5455,7 +5609,11 @@
     },
     "crazy-climber": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "Crazy Climber"
     },
     "cross-force": {
@@ -5465,7 +5623,11 @@
     },
     "crossbow": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Crossbow"
     },
     "cruise-missile": {
@@ -5480,12 +5642,20 @@
     },
     "crystal-castles": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Crystal Castles"
     },
     "cubicolor": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Puzzle"
+        ]
+      },
       "title": "Cubicolor"
     },
     "custer-s-revenge": {
@@ -5510,7 +5680,11 @@
     },
     "deadly-duck": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Deadly Duck"
     },
     "death-trap": {
@@ -5520,7 +5694,11 @@
     },
     "defender": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Defender"
     },
     "demolition-herby": {
@@ -5530,12 +5708,20 @@
     },
     "demon-attack": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Demon Attack"
     },
     "demons-to-diamonds": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Demons to Diamonds"
     },
     "depth-charge": {
@@ -5560,7 +5746,11 @@
     },
     "dice-puzzle": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Puzzle"
+        ]
+      },
       "title": "Dice Puzzle"
     },
     "die-ente-und-der-wolf": {
@@ -5570,12 +5760,20 @@
     },
     "dig-dug": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Dig Dug"
     },
     "dishaster": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Dishaster"
     },
     "dodge-em-dodger-cars": {
@@ -5585,7 +5783,11 @@
     },
     "dolphin": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Dolphin"
     },
     "donald-duck-s-speedboat-prototype-19830412": {
@@ -5595,7 +5797,11 @@
     },
     "donkey-kong": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "Donkey Kong"
     },
     "donkey-kong-junior": {
@@ -5605,12 +5811,20 @@
     },
     "double-dragon": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Double Dragon"
     },
     "double-dunk": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "Double Dunk"
     },
     "dragon-defender-pal-ariola": {
@@ -5620,12 +5834,20 @@
     },
     "dragonfire": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Dragonfire"
     },
     "dragster": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Racing"
+        ]
+      },
       "title": "Dragster"
     },
     "dukes-of-hazzard": {
@@ -5645,17 +5867,29 @@
     },
     "e-t-the-extra-terrestrial": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action Adventure"
+        ]
+      },
       "title": "E.T. - The Extra-Terrestrial"
     },
     "eggomania": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Eggomania"
     },
     "elevator-action": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "Elevator Action"
     },
     "elf-adventure-prototype-19830525": {
@@ -5680,12 +5914,20 @@
     },
     "enduro": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Racing"
+        ]
+      },
       "title": "Enduro"
     },
     "entombed": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Entombed"
     },
     "espial": {
@@ -5695,7 +5937,11 @@
     },
     "exocet": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Exocet"
     },
     "f-14-tomcat": {
@@ -5705,22 +5951,39 @@
     },
     "fantastic-voyage": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Fantastic Voyage"
     },
     "fast-eddie": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Fast Eddie"
     },
     "fast-food": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Fast Food"
     },
     "fatal-run": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Racing",
+          "Shooter"
+        ]
+      },
       "title": "Fatal Run"
     },
     "fathom": {
@@ -5755,7 +6018,11 @@
     },
     "fishing-derby": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "Fishing Derby"
     },
     "flag-capture-capture": {
@@ -5780,12 +6047,20 @@
     },
     "frankenstein-s-monster": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action Adventure"
+        ]
+      },
       "title": "Frankenstein's Monster"
     },
     "freeway": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Freeway"
     },
     "frog-pond-prototype-19820827": {
@@ -5795,12 +6070,20 @@
     },
     "frogger": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Frogger"
     },
     "frogger-ii-threeedeep": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Frogger II - Threeedeep!"
     },
     "frogs-and-flies-frogs-n-flies": {
@@ -5810,12 +6093,20 @@
     },
     "front-line": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Front Line"
     },
     "frostbite": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "Frostbite"
     },
     "fun-with-numbers": {
@@ -5835,7 +6126,11 @@
     },
     "g-i-joe-cobra-strike": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "G.I. Joe - Cobra Strike"
     },
     "galaxian": {
@@ -5870,17 +6165,29 @@
     },
     "ghost-manor": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Ghost Manor"
     },
     "ghostbusters": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Ghostbusters"
     },
     "ghostbusters-ii": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Ghostbusters II"
     },
     "gigolo": {
@@ -5905,7 +6212,11 @@
     },
     "golf": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "Golf"
     },
     "good-luck-charlie-brown": {
@@ -5920,17 +6231,29 @@
     },
     "gorf": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Gorf"
     },
     "grand-prix": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Racing"
+        ]
+      },
       "title": "Grand Prix"
     },
     "gravitar": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Gravitar"
     },
     "great-escape": {
@@ -5940,7 +6263,11 @@
     },
     "gremlins": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Gremlins"
     },
     "grover-s-music-maker-prototype-19830118": {
@@ -5955,17 +6282,29 @@
     },
     "gyruss": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Gyruss"
     },
     "h-e-r-o": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "H.E.R.O."
     },
     "halloween": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Halloween"
     },
     "hangman-spelling": {
@@ -5985,7 +6324,12 @@
     },
     "haunted-house": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action Adventure",
+          "Horror"
+        ]
+      },
       "title": "Haunted House"
     },
     "hobo": {
@@ -6025,7 +6369,11 @@
     },
     "i-want-my-mommy": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "I Want My Mommy"
     },
     "ice-hockey-le-hockey-sur-glace": {
@@ -6035,7 +6383,11 @@
     },
     "ikari-warriors": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Ikari Warriors"
     },
     "immies-aggies": {
@@ -6065,27 +6417,47 @@
     },
     "james-bond-007": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "James Bond 007"
     },
     "jawbreaker": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Jawbreaker"
     },
     "journey-escape": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Journey Escape"
     },
     "joust": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "Joust"
     },
     "jr-pac-man": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Jr. Pac-Man"
     },
     "jungle-fever": {
@@ -6095,7 +6467,11 @@
     },
     "jungle-hunt": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "Jungle Hunt"
     },
     "kabobber-prototype-19830725": {
@@ -6105,7 +6481,11 @@
     },
     "kaboom": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Kaboom!"
     },
     "kamikaze-saucers": {
@@ -6115,47 +6495,83 @@
     },
     "kangaroo": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "Kangaroo"
     },
     "karate": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Fighting"
+        ]
+      },
       "title": "Karate"
     },
     "keystone-kapers": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "Keystone Kapers"
     },
     "king-kong": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "King Kong"
     },
     "klax": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Puzzle"
+        ]
+      },
       "title": "Klax"
     },
     "knight-on-the-town": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Knight on the Town"
     },
     "kool-aid-man": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Kool-Aid Man"
     },
     "krull": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Adventure"
+        ]
+      },
       "title": "Krull"
     },
     "kung-fu-master": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Kung-Fu Master"
     },
     "kung-fu-superkicks-pursuit-of-the-ninja": {
@@ -6180,7 +6596,11 @@
     },
     "laser-blast": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Laser Blast"
     },
     "laser-gates": {
@@ -6200,17 +6620,29 @@
     },
     "lochjaw": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Lochjaw"
     },
     "lock-n-chase": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Lock 'n' Chase"
     },
     "london-blitz": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "London Blitz"
     },
     "looping": {
@@ -6220,7 +6652,11 @@
     },
     "lost-luggage": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Lost Luggage"
     },
     "m-a-d": {
@@ -6230,7 +6666,11 @@
     },
     "m-a-s-h": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "M*A*S*H"
     },
     "magicard": {
@@ -6265,17 +6705,29 @@
     },
     "mario-bros": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "Mario Bros."
     },
     "master-builder": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Master Builder"
     },
     "masters-of-the-universe-the-power-of-he-man": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Masters of the Universe - The Power of He-Man"
     },
     "math-gran-prix": {
@@ -6295,7 +6747,11 @@
     },
     "mega-force": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Mega Force"
     },
     "megaboy": {
@@ -6320,12 +6776,20 @@
     },
     "midnight-magic": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Pinball"
+        ]
+      },
       "title": "Midnight Magic"
     },
     "millipede": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Millipede"
     },
     "mind-maze-prototype-19841010": {
@@ -6345,7 +6809,12 @@
     },
     "mines-of-minos": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze",
+          "Strategy"
+        ]
+      },
       "title": "Mines of Minos"
     },
     "miniature-golf-arcade-golf": {
@@ -6394,7 +6863,11 @@
     },
     "moon-patrol": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Moon Patrol"
     },
     "moonsweeper": {
@@ -6419,7 +6892,11 @@
     },
     "mountain-king": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "Mountain King"
     },
     "mountain-man": {
@@ -6429,12 +6906,20 @@
     },
     "mouse-trap": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Mouse Trap"
     },
     "mr-do": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Mr. Do!"
     },
     "mr-postman-digitel": {
@@ -6444,7 +6929,11 @@
     },
     "ms-pac-man": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Ms. Pac-Man"
     },
     "my-golf": {
@@ -6454,17 +6943,29 @@
     },
     "name-this-game": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Name This Game"
     },
     "night-driver": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Racing"
+        ]
+      },
       "title": "Night Driver"
     },
     "nightmare": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Nightmare"
     },
     "no-escape": {
@@ -6474,17 +6975,29 @@
     },
     "nuts": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Nuts"
     },
     "obelix": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Obelix"
     },
     "off-the-wall": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Off the Wall"
     },
     "off-your-rocker": {
@@ -6494,12 +7007,20 @@
     },
     "oink": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Oink!"
     },
     "omega-race": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Omega Race"
     },
     "open-sesame": {
@@ -6544,7 +7065,11 @@
     },
     "parachute": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "Parachute"
     },
     "peek-a-boo": {
@@ -6554,7 +7079,12 @@
     },
     "pengo": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze",
+          "Puzzle"
+        ]
+      },
       "title": "Pengo"
     },
     "pete-rose-baseball": {
@@ -6579,12 +7109,20 @@
     },
     "pharaoh-s-curse": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Pharaoh's Curse"
     },
     "phoenix": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Phoenix"
     },
     "pick-n-pile": {
@@ -6638,12 +7176,20 @@
     },
     "planet-patrol": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Planet Patrol"
     },
     "plaque-attack": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Educational"
+        ]
+      },
       "title": "Plaque Attack"
     },
     "pleiades": {
@@ -6653,7 +7199,11 @@
     },
     "polaris": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Polaris"
     },
     "polo": {
@@ -6668,12 +7218,20 @@
     },
     "pooyan": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Pooyan"
     },
     "popeye": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "Popeye"
     },
     "porky-s": {
@@ -6688,7 +7246,11 @@
     },
     "private-eye": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Private Eye"
     },
     "pygmy": {
@@ -6703,7 +7265,12 @@
     },
     "q-bert": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform",
+          "Puzzle"
+        ]
+      },
       "title": "Q*bert"
     },
     "q-bert-s-qubes": {
@@ -6713,17 +7280,29 @@
     },
     "quadrun": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Quadrun"
     },
     "quest-for-quintana-roo": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action Adventure"
+        ]
+      },
       "title": "Quest for Quintana Roo"
     },
     "quick-step": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Quick Step!"
     },
     "r2d-tank": {
@@ -6738,7 +7317,11 @@
     },
     "racquetball": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "Racquetball"
     },
     "radar-lock": {
@@ -6753,7 +7336,11 @@
     },
     "raiders-of-the-lost-ark": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action Adventure"
+        ]
+      },
       "title": "Raiders of the Lost Ark"
     },
     "ram-it": {
@@ -6763,32 +7350,57 @@
     },
     "rampage": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Arcade",
+          "Platform"
+        ]
+      },
       "title": "Rampage!"
     },
     "reactor": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Reactor"
     },
     "realsports-baseball": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "RealSports Baseball"
     },
     "realsports-basketball": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "RealSports Basketball"
     },
     "realsports-boxing": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "RealSports Boxing"
     },
     "realsports-football": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "RealSports Football"
     },
     "realsports-soccer-football-realsports-soccer": {
@@ -6798,12 +7410,20 @@
     },
     "realsports-tennis": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "RealSports Tennis"
     },
     "realsports-volleyball": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "RealSports Volleyball"
     },
     "rescue-terra-i": {
@@ -6813,22 +7433,38 @@
     },
     "revenge-of-the-beefsteak-tomatoes": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Revenge of the Beefsteak Tomatoes"
     },
     "riddle-of-the-sphinx": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action Adventure"
+        ]
+      },
       "title": "Riddle of the Sphinx"
     },
     "river-patrol": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "River Patrol"
     },
     "river-raid": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "River Raid"
     },
     "river-raid-ii": {
@@ -6843,17 +7479,29 @@
     },
     "robin-hood": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Robin Hood"
     },
     "robot-tank": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Robot Tank"
     },
     "roc-n-rope": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "Roc 'n Rope"
     },
     "rocky-bullwinkle-prototype-19830420": {
@@ -6888,7 +7536,11 @@
     },
     "save-our-ship": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Save Our Ship"
     },
     "save-the-whales": {
@@ -6898,7 +7550,11 @@
     },
     "sea-battle": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Strategy"
+        ]
+      },
       "title": "Sea Battle"
     },
     "sea-hunt-cce": {
@@ -6918,7 +7574,11 @@
     },
     "seaquest": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Seaquest"
     },
     "secret-agent": {
@@ -6928,7 +7588,11 @@
     },
     "secret-quest": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action Adventure"
+        ]
+      },
       "title": "Secret Quest"
     },
     "see-saw": {
@@ -6938,7 +7602,11 @@
     },
     "sentinel": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Sentinel"
     },
     "shootin-gallery": {
@@ -6968,17 +7636,29 @@
     },
     "skate-boardin": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "Skate Boardin'"
     },
     "skeet-shoot": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Skeet Shoot"
     },
     "ski-hunt": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "Ski Hunt"
     },
     "ski-run": {
@@ -7003,7 +7683,11 @@
     },
     "sky-jinks": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Racing"
+        ]
+      },
       "title": "Sky Jinks"
     },
     "sky-patrol": {
@@ -7028,7 +7712,11 @@
     },
     "smurf-rescue-in-gargamel-s-castle": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "Smurf - Rescue in Gargamel's Castle"
     },
     "smurfs-save-the-day": {
@@ -7048,7 +7736,11 @@
     },
     "snoopy-and-the-red-baron": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action Adventure"
+        ]
+      },
       "title": "Snoopy and the Red Baron"
     },
     "snow-white-and-the-seven-dwarfs-prototype-19830209": {
@@ -7058,7 +7750,11 @@
     },
     "solar-fox": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Puzzle"
+        ]
+      },
       "title": "Solar Fox"
     },
     "solar-storm": {
@@ -7068,7 +7764,11 @@
     },
     "solaris": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Simulation"
+        ]
+      },
       "title": "Solaris"
     },
     "sorcerer": {
@@ -7078,7 +7778,11 @@
     },
     "sorcerer-s-apprentice": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Strategy"
+        ]
+      },
       "title": "Sorcerer's Apprentice"
     },
     "space-adventure": {
@@ -7093,7 +7797,11 @@
     },
     "space-cavern": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Space Cavern"
     },
     "space-invaders": {
@@ -7103,12 +7811,20 @@
     },
     "space-jockey": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Space Jockey"
     },
     "space-shuttle-a-journey-into-space": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Simulation"
+        ]
+      },
       "title": "Space Shuttle - A Journey Into Space"
     },
     "space-tunnel-weltraum-tunnel": {
@@ -7123,7 +7839,11 @@
     },
     "spacechase": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Spacechase"
     },
     "spacemaster-x-7": {
@@ -7133,12 +7853,20 @@
     },
     "spider-fighter": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Spider Fighter"
     },
     "spider-man": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action Adventure"
+        ]
+      },
       "title": "Spider-Man"
     },
     "spider-maze": {
@@ -7153,7 +7881,11 @@
     },
     "spike-s-peak": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Spike's Peak"
     },
     "spinning-fireball-pal-unknown": {
@@ -7178,7 +7910,11 @@
     },
     "spy-hunter": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Spy Hunter"
     },
     "squeeze-box": {
@@ -7198,22 +7934,38 @@
     },
     "sssnake": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Sssnake"
     },
     "stampede": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Stampede"
     },
     "star-fox": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Star Fox"
     },
     "star-raiders": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Simulation"
+        ]
+      },
       "title": "Star Raiders"
     },
     "star-ship-outer-space": {
@@ -7223,7 +7975,11 @@
     },
     "star-strike": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Star Strike"
     },
     "star-trek-strategic-operations-simulator": {
@@ -7233,22 +7989,38 @@
     },
     "star-voyager": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Star Voyager"
     },
     "star-wars-jedi-arena": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Star Wars - Jedi Arena"
     },
     "star-wars-return-of-the-jedi-death-star-battle": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Star Wars - Return of the Jedi - Death Star Battle"
     },
     "star-wars-return-of-the-jedi-ewok-adventure": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Star Wars - Return of the Jedi - Ewok Adventure"
     },
     "star-wars-the-arcade-game": {
@@ -7258,22 +8030,38 @@
     },
     "star-wars-the-empire-strikes-back": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Star Wars - The Empire Strikes Back"
     },
     "stargate": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Stargate"
     },
     "stargunner": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Stargunner"
     },
     "starmaster": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "StarMaster"
     },
     "stellar-track": {
@@ -7338,7 +8126,11 @@
     },
     "summer-games": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "Summer Games"
     },
     "super-baseball": {
@@ -7363,7 +8155,11 @@
     },
     "super-cobra": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Super Cobra"
     },
     "super-ferrari": {
@@ -7378,7 +8174,11 @@
     },
     "superman": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action Adventure"
+        ]
+      },
       "title": "Superman"
     },
     "surf-s-up": {
@@ -7388,7 +8188,11 @@
     },
     "surfer-s-paradise-but-danger-below": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Surfer's Paradise - But Danger Below!"
     },
     "surround-chase": {
@@ -7418,12 +8222,22 @@
     },
     "tac-scan": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter",
+          "Simulation",
+          "Strategy"
+        ]
+      },
       "title": "Tac-Scan"
     },
     "tanks-but-no-tanks": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Tanks But No Tanks"
     },
     "tapeworm": {
@@ -7433,17 +8247,29 @@
     },
     "tapper": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Tapper"
     },
     "tax-avoiders": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Tax Avoiders"
     },
     "taz": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Taz"
     },
     "telepathy": {
@@ -7468,7 +8294,11 @@
     },
     "the-activision-decathlon": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "The Activision Decathlon"
     },
     "the-alligator-people": {
@@ -7483,7 +8313,11 @@
     },
     "the-earth-dies-screaming": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "The Earth Dies Screaming"
     },
     "the-entity": {
@@ -7503,7 +8337,11 @@
     },
     "the-texas-chainsaw-massacre": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "The Texas Chainsaw Massacre"
     },
     "thunderground": {
@@ -7518,7 +8356,11 @@
     },
     "time-pilot": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Time Pilot"
     },
     "time-warp": {
@@ -7548,7 +8390,11 @@
     },
     "tooth-protectors": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Tooth Protectors"
     },
     "top-gun-air-patrol": {
@@ -7558,7 +8404,11 @@
     },
     "towering-inferno": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Towering Inferno"
     },
     "track-and-field": {
@@ -7578,12 +8428,20 @@
     },
     "trick-shot": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "Trick Shot"
     },
     "tron-deadly-discs": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "TRON - Deadly Discs"
     },
     "tuby-bird": {
@@ -7593,7 +8451,11 @@
     },
     "tunnel-runner": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Tunnel Runner"
     },
     "turmoil": {
@@ -7603,7 +8465,11 @@
     },
     "tutankham": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Tutankham"
     },
     "ufo-patrol": {
@@ -7628,17 +8494,29 @@
     },
     "up-n-down": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Racing"
+        ]
+      },
       "title": "Up 'n Down"
     },
     "vanguard": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Vanguard"
     },
     "venture": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Action"
+        ]
+      },
       "title": "Venture"
     },
     "video-checkers-checkers-atari-video-checkers": {
@@ -7658,7 +8536,11 @@
     },
     "video-life": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Simulation"
+        ]
+      },
       "title": "Video Life"
     },
     "video-olympics-pong-sports": {
@@ -7703,7 +8585,11 @@
     },
     "warlords": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "Warlords"
     },
     "warplock": {
@@ -7728,17 +8614,29 @@
     },
     "winter-games": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Sports"
+        ]
+      },
       "title": "Winter Games"
     },
     "wizard": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Wizard"
     },
     "wizard-of-wor": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Maze"
+        ]
+      },
       "title": "Wizard of Wor"
     },
     "word-zapper": {
@@ -7753,7 +8651,11 @@
     },
     "world-end": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Shooter"
+        ]
+      },
       "title": "World End"
     },
     "worm-war-i": {
@@ -7768,7 +8670,11 @@
     },
     "xenophobe": {
       "artwork": {},
-      "metadata": {},
+      "metadata": {
+        "genres": [
+          "Platform"
+        ]
+      },
       "title": "Xenophobe"
     },
     "yars-revenge": {
